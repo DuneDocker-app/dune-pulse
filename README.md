@@ -5,7 +5,7 @@
 <h1 align="center">Dune Pulse</h1>
 
 <p align="center">
-  A local telemetry companion for <em>Dune: Awakening</em>: read-only online, with optional single-player tools.<br>
+  A local telemetry companion for <em>Dune: Awakening</em>: read-only with BattlEye on, with optional single-player tools and voice chat for self-hosted servers.<br>
   A tool in the <a href="https://dunedocker.app">DuneDocker.app</a> family.
 </p>
 
@@ -20,7 +20,7 @@
 
 ---
 
-Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing. In single player, its optional tools can edit your save, after backing it up, and load a small helper into the game with BattlEye off ([single-player tools](#single-player-tools)).
+Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing. In single player, its optional tools can edit your save, after backing it up, and load a small helper into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session.
 
 This repository is where Dune Pulse is **downloaded** and where you **report problems and ideas**. The source code is kept in a separate repository.
 
@@ -74,14 +74,14 @@ Dune Pulse checks for new versions about a minute after it starts and then daily
 **It never:**
 
 - shows or stores anything about **other players**;
-- **changes the game online**: with BattlEye running it only reads (the [single-player tools](#single-player-tools) are the only exception, and only in single player);
+- **changes the game online**: with BattlEye running it only reads. The exceptions are the [single-player tools](#single-player-tools), only in single player, and [voice chat](#voice-chat), only when you start it for a self-hosted server without BattlEye;
 - sends keyboard or mouse input, or automates anything;
 - reads your **accounts**, passwords, chat or Steam login;
-- **uploads** anything: there's no telemetry or analytics.
+- **uploads** anything: there's no telemetry or analytics. The voice client sends your microphone to the server's voice relay, only while you hold V in a voice session.
 
 **What stays on your PC:** your settings, the overlay's layout and, unless you turn it off in **Settings › Characters**, a memory of your characters (level, world, last place, bases and recent sessions) in `%LOCALAPPDATA%\DunePulse`. Setup logs are in `%ProgramData%\DunePulse\Setup`.
 
-**What it downloads:** update checks and the signed list of approved Dune Pulse builds from `cdn.ferretech.org`, and, only if you agree while installing, Microsoft's .NET runtime from Microsoft. None of these carries your account, character, server or PC details.
+**What it downloads:** update checks and the signed list of approved Dune Pulse builds from `cdn.ferretech.org`, the voice client, only when you press **Play with voice** and confirm, and, only if you agree while installing, Microsoft's .NET runtime from Microsoft. None of these carries your account, character, server or PC details.
 
 **How it's protected:** a small Microsoft-signed driver copies values out of the game for Dune Pulse's background service, and serves nothing else. It accepts only Dune Pulse's own signed programs, listed by exact file fingerprint in a list signed by FerreTech that expires every 30 days. The service talks only to the Windows user who installed Dune Pulse, reads only the Dune: Awakening process in your own session, and only for game versions it recognizes. The optional live helper is signed by FerreTech Interactive LLC; setup checks its fingerprint and signer like the programs and installs it in a folder only administrators can change, and Dune Pulse checks that BattlEye isn't running before loading it.
 
@@ -91,6 +91,10 @@ These change something only in single player, and only when you use them:
 
 - **Save edits and restores** (such as Refill and repair, save teleport, land claim, or putting a backup back) write to your single-player save (`game.db`). They run only with the game closed, or at the menu once the game has finished saving. Dune Pulse first backs up your save as it is, checks the change on a working copy, then replaces the save in one step. Backups stay in `%LOCALAPPDATA%\DunePulse\Saves\Backups`.
 - **The live tools** (`PulseLive.dll`, for live teleport and travel) are offered by setups that carry them, unticked on a first install. When installed, Dune Pulse loads this small signed helper into the game only in eligible single-player sessions with BattlEye off, and it refuses to run if BattlEye is there. Leave it off if you play on servers only.
+
+### Voice chat
+
+In development builds only, for now. On a self-hosted server that runs a voice relay, **Play with voice** lets you talk to players near you. Only when you press it and confirm, Dune Pulse replaces one game file (`gmesdk.dll`) in the Steam version of the game and starts it without BattlEye; when you close the game, it puts the original back. **Never join official servers while the file is replaced: a modified game file there risks a ban.** How to use it, what it changes and its limits: [voice chat guide](docs/VOICE-CHAT.md).
 
 ## Reporting a problem or an idea
 
@@ -106,7 +110,7 @@ Please leave out personal details: character and account names, server names you
 
 ## Things to know
 
-- Dune Pulse is an **unofficial community tool**. It isn't affiliated with or endorsed by Funcom. Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. In single player, the optional save edits write to your save after backing it up, and the optional live helper (`PulseLive.dll`, unticked on a first install) loads into the game only in eligible single-player sessions with BattlEye off. Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it, so use it at your own discretion.
+- Dune Pulse is an **unofficial community tool**. It isn't affiliated with or endorsed by Funcom. Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. In single player, the optional save edits write to your save after backing it up, and the optional live helper (`PulseLive.dll`, unticked on a first install) loads into the game only in eligible single-player sessions with BattlEye off. Voice chat, only when you start it for a self-hosted server, replaces one game file for that session with BattlEye off. Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it, so use it at your own discretion.
 - It's in **beta**: expect rough edges, and some values may be missing for a while after a game patch.
 
 ## Credits and names
