@@ -20,13 +20,13 @@
 
 ---
 
-Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing. In single player, its optional tools can edit your save, after backing it up, and load a small helper into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session.
+Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game, and in single player from your save, on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing about you. In single player, its optional tools can edit your save, after backing it up, and load a small helper into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session, and sends your microphone to the server's voice relay while you hold V.
 
 This repository is where Dune Pulse is **downloaded** and where you **report problems and ideas**. The source code is kept in a separate repository.
 
 ## Download
 
-Get `DunePulseSetup-<version>.exe` from [**Releases**](../../releases). Versions marked **Pre-release** are betas.
+**There is no public release yet.** When there is, `DunePulseSetup-<version>.exe` will be in [**Releases**](../../releases); versions marked **Pre-release** are betas. Some of what this page describes is in development builds only.
 
 **Check that the file is genuine before running it.** Official releases are signed by **FerreTech Interactive LLC**:
 
@@ -55,42 +55,45 @@ Don't run a Dune Pulse setup from anywhere else, and don't run one whose signatu
 2. Start **Dune Pulse**. It connects to the game by itself when Dune: Awakening is running, and reconnects after a drop.
 3. To remove it: **Settings → Apps → Dune Pulse → Uninstall**. This removes the app, its background service, the driver, the renewal task and its files. You can keep or delete your settings and remembered characters.
 
-Dune Pulse checks for new versions about a minute after it starts and then daily. You can turn this off in **Settings**.
+Dune Pulse checks for new versions shortly after it starts and then daily. You can change how often, or turn it off, in **Settings**.
 
 ## What it reads, and what it never does
 
-**It reads only what the dashboard and the overlay show, about you:**
+**It reads only what its pages and the overlay show, about you unless noted:**
 
-- your character: health, water, stamina, energy, heat, cold, spice, armor, radiation protection, whether your shield is on, your radiation zone and meter, what you're holding (to tell when you're in build mode), position, map and heading; on the main menu, your character's name, level, world, sietch and faction;
+- your character: health, water, stamina, energy, heat, cold, spice, armor, radiation protection, whether your shield is on, your radiation zone and meter, what you're holding (to tell when you're in build mode), position, map, heading and speed, the security zone you're in (PvE or PvP), your skills, how full your backpack is, and whether a game menu is open; on the main menu, your character's name, level, world, sietch and faction;
 - the vehicle you're in: hull, temperature, fuel, modules and speed;
-- your world: time of day, Coriolis storm timing, the server and region;
-- your session: whether you're on the menu, in single player, or on an official or custom server, from two markers in the game's own log file (it keeps nothing else from the log), and whether BattlEye is running, from the names of running programs;
+- your world: time of day, Coriolis storm timing, sandstorms near you, the server and region;
+- your session: whether you're on the menu, in single player, or on an official or custom server, when the game last saved, and whether it was started with BattlEye off, from the game's own log file (server addresses in it are never kept); and whether BattlEye is running, from the names of running programs;
 - your bases: power, water, shields, claim size, power-down timer and generators;
-- a base blueprint, only when you click **Export base**, saved where you choose;
-- in single player, your save (`game.db`) from your own Windows user's game folder, at the menu or with the game closed, for the progression, map and single-player tools pages. It never reads the save's platform account identifiers.
+- other bases the game has loaded near you: only where each stands and when you saw it, never whose it is;
+- the Landsraad's Top Contributors: guild names and their influence, while the game's Landsraad board is open or, in single player, from your save;
+- a base's blueprint or backup, only when you export it, saved where you choose;
+- in single player, your save (`game.db`) from your own Windows user's game folder, at the menu or with the game closed, for the progression, map and single-player tools pages. It never reads the save's platform account identifiers;
+- the game's window setting, from its settings file, and, while the Achievements page is open, Steam's achievement files for the game on your PC. Steam's account number only picks the file; it is never shown or kept.
 
 **The overlay** is off until you turn it on. It's a see-through window of Dune Pulse's own, drawn over the game: nothing is added to the game, clicks pass through it, and it shows only values Dune Pulse already has. While it's on, Ctrl+Shift+F10 edits its layout and Ctrl+Shift+F11 shows or hides it, even with the game in front.
 
 **It never:**
 
-- shows or stores anything about **other players**;
+- shows or stores **other players'** names, positions, health or equipment. Other bases are kept on your PC as locations only (untick **Other bases** in the MAP tab's key to hide them), and the Landsraad's top guilds by name;
 - **changes the game online**: with BattlEye running it only reads. The exceptions are the [single-player tools](#single-player-tools), only in single player, and [voice chat](#voice-chat), only when you start it for a self-hosted server without BattlEye;
-- sends keyboard or mouse input, or automates anything;
+- sends keyboard or mouse input, or plays for you;
 - reads your **accounts**, passwords, chat or Steam login;
-- **uploads** anything: there's no telemetry or analytics. The voice client sends your microphone to the server's voice relay, only while you hold V in a voice session.
+- **uploads** anything about you: there's no telemetry or analytics. The 3D view asks for the models a base uses, and the community library sends your search. The voice client sends your microphone to the server's voice relay, only while you hold V in a voice session.
 
-**What stays on your PC:** your settings, the overlay's layout and, unless you turn it off in **Settings › Characters**, a memory of your characters (level, world, last place, bases and recent sessions) in `%LOCALAPPDATA%\DunePulse`. Setup logs are in `%ProgramData%\DunePulse\Setup`.
+**What stays on your PC:** your settings, the overlay's layout and, unless you turn it off in **Settings › Characters**, a memory of your characters (level, world, last place, bases, other bases seen, skills, Landsraad contributors and recent sessions) in `%LOCALAPPDATA%\DunePulse`. Setup logs are in `%ProgramData%\DunePulse\Setup`.
 
-**What it downloads:** update checks and the signed list of approved Dune Pulse builds from `cdn.ferretech.org`, the voice client, only when you press **Play with voice** and confirm, and, only if you agree while installing, Microsoft's .NET runtime from Microsoft. None of these carries your account, character, server or PC details.
+**What it downloads:** update checks and the signed list of approved Dune Pulse builds from `cdn.ferretech.org`, the voice client, only when you press **Play with voice** and confirm, 3D models and the community library's bases and pictures from `blueprints.dunedocker.app`, only once you turn the 3D view on or open the library, and, only if you agree while installing, Microsoft's .NET runtime from Microsoft. None of these carries your account, character, server or PC details.
 
 **How it's protected:** a small Microsoft-signed driver copies values out of the game for Dune Pulse's background service, and serves nothing else. It accepts only Dune Pulse's own signed programs, listed by exact file fingerprint in a list signed by FerreTech that expires every 30 days. The service talks only to the Windows user who installed Dune Pulse, reads only the Dune: Awakening process in your own session, and only for game versions it recognizes. The optional live helper is signed by FerreTech Interactive LLC; setup checks its fingerprint and signer like the programs and installs it in a folder only administrators can change, and Dune Pulse checks that BattlEye isn't running before loading it.
 
 ### Single-player tools
 
-These change something only in single player, and only when you use them:
+These change something only in single player, and only when you use them or have set them to run:
 
-- **Save edits and restores** (such as Refill and repair, save teleport, land claim, or putting a backup back) write to your single-player save (`game.db`). They run only with the game closed, or at the menu once the game has finished saving. Dune Pulse first backs up your save as it is, checks the change on a working copy, then replaces the save in one step. Backups stay in `%LOCALAPPDATA%\DunePulse\Saves\Backups`.
-- **The live tools** (`PulseLive.dll`, for live teleport and travel) are offered by setups that carry them, unticked on a first install. When installed, Dune Pulse loads this small signed helper into the game only in eligible single-player sessions with BattlEye off, and it refuses to run if BattlEye is there. Leave it off if you play on servers only.
+- **Save edits and restores** (such as Refill and repair, save teleport, land claim, journeys, giving items, or putting a backup back) write to your single-player save (`game.db`). They run only with the game closed, or at the menu once the game has finished saving. Dune Pulse first backs up your save as it is, checks the change on a working copy, then replaces the save in one step. Backups stay in `%LOCALAPPDATA%\DunePulse\Saves\Backups`. An edit you queue while in a world runs by itself once the game has saved at the menu or closed. Refill and repair can also run when Dune Pulse starts with the game closed, only if you turn that on, after a countdown you can skip.
+- **The live tools** (`PulseLive.dll`, for live teleport and travel, giving items, and completing or resetting journeys) are offered by setups that carry them, unticked on a first install. When installed, Dune Pulse loads this small signed helper into the game by itself, only in eligible single-player sessions with BattlEye off, and it refuses to run if BattlEye is there. Leave it off if you play on servers only.
 
 ### Voice chat
 
