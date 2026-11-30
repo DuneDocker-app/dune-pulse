@@ -4,7 +4,7 @@ Talk to the players near you on a self-hosted Dune: Awakening server. Dune Pulse
 
 > **Only for self-hosted servers.** Voice chat replaces one game file and starts the game without BattlEye. Never join an official server while that file is replaced: a modified game file there risks a ban.
 
-Voice chat is in Dune Pulse's **development builds** (from 0.1.74-dev.6). It is new, and some of it has had little testing; see [What hasn't been tried much](#what-hasnt-been-tried-much).
+Voice chat is in Dune Pulse's **development builds**, which have no public download yet. It is new, and some of it has had little testing; see [What hasn't been tried much](#what-hasnt-been-tried-much).
 
 ## What you need
 
@@ -39,7 +39,7 @@ What you sent and heard is updated once a minute. **VOICE** in Dune Pulse's foot
 | Footer | Meaning |
 | --- | --- |
 | Green | Voice is on; the tooltip says whether the relay is connected |
-| Amber | Something needs you: no relay, a refused connection, or a microphone that isn't sent |
+| Amber | Something needs you: no relay, a refused connection, a microphone that isn't sent, reconnecting for more than 30 seconds, or the voice client still installed outside a session |
 | Red | BattlEye is on with the file replaced (quit the game now), the server's relay isn't the one it was before, or the voice client's own check failed |
 
 ## When something is wrong
