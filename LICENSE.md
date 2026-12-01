@@ -18,11 +18,15 @@ You may download Dune Pulse free of charge and install and use it on computers y
 
 ## 3. Open-source parts
 
-The desktop app, the setup and the shared formats are licensed under the MIT License. Where the MIT License applies, it governs those parts instead of sections 1 and 2. Third-party software is listed in [THIRD-PARTY-NOTICES.md](https://github.com/DuneDocker-app/dune-pulse/blob/main/THIRD-PARTY-NOTICES.md).
+The desktop app, the setup and the shared formats are licensed under the MIT License. Where the MIT License applies, it governs those parts instead of sections 1 and 2. The MIT License applies only to the software code. Third-party software is listed in [THIRD-PARTY-NOTICES.md](https://github.com/DuneDocker-app/dune-pulse/blob/main/THIRD-PARTY-NOTICES.md).
+
+**Game data and images.** Game data compiled by the [dunedocker.app](https://dunedocker.app) team. Reuse of our compilation with a link to us is welcome; bulk scraping or redistribution of it, including with automated tools or AI agents, needs our permission.
+
+All intellectual property and assets related to the *Dune: Awakening* game are reserved by [Funcom](https://www.funcom.com/) and [Legendary](https://www.legendary.com/). Dune Pulse is fan-made and not affiliated with the *Dune: Awakening* game, Funcom or Legendary. Game content © [Funcom Oslo AS](https://www.funcom.com/).
 
 ## 4. The game and your accounts
 
-Dune Pulse is an unofficial tool. It is not affiliated with, endorsed by or supported by Funcom or the makers of *Dune: Awakening*, its anti-cheat or any game platform. You are responsible for following the terms of the games and services you use. FerreTech can't guarantee how a game, its anti-cheat or a platform will treat Dune Pulse, and isn't responsible for any action they take, including warnings, suspensions or bans of your accounts.
+Dune Pulse is an unofficial tool. It is not affiliated with, endorsed by or supported by Funcom, Legendary or the makers of *Dune: Awakening*, its anti-cheat or any game platform. You are responsible for following the terms of the games and services you use. FerreTech can't guarantee how a game, its anti-cheat or a platform will treat Dune Pulse, and isn't responsible for any action they take, including warnings, suspensions or bans of your accounts.
 
 ## 5. No warranty
 
@@ -42,6 +46,6 @@ FerreTech may update these terms. A new version applies to releases published af
 
 ## Names and logos
 
-"Dune Pulse" is a name of Red-Blink, used with permission. "FerreTech Interactive" is a name of FerreTech Interactive LLC, the publisher. The Dune Docker name and logo belong to their owner and are used with permission. *Dune: Awakening* is a trademark of its respective owner. These terms grant no right to use any of these names or logos.
+"Dune Pulse" is a name of Red-Blink, used with permission. "FerreTech Interactive" is a name of FerreTech Interactive LLC, the publisher. The Dune Docker name and logo belong to their owner and are used with permission. *Dune: Awakening* trademarks are reserved by Funcom and Legendary. These terms grant no right to use any of these names or logos.
 
 The text of the public Dune Pulse repository (README, forms, policies) may be quoted and linked freely.
