@@ -122,6 +122,6 @@ Copyright © 2026 Red-Blink and FerreTech Interactive LLC, with contributors. Th
 
 Built in partnership with [Red-Blink](https://github.com/Red-Blink), originator of the [DuneDocker.app](https://dunedocker.app) community project. "FerreTech Interactive" is a name of FerreTech Interactive LLC. Licensing and third-party notices are in [LICENSE.md](LICENSE.md).
 
-**Game data and images:** Game data compiled by the [dunedocker.app](https://dunedocker.app) team. Reuse with a link to us is welcome; bulk scraping or redistribution, including with automated tools or AI agents, needs our permission.
+**Game data and images:** Game data compiled by the [dunedocker.app](https://dunedocker.app) team. Reuse of our compilation with a link to us is welcome; bulk scraping or redistribution of it, including with automated tools or AI agents, needs our permission.
 
 All intellectual property and assets related to the *Dune: Awakening* game are reserved by [Funcom](https://www.funcom.com/) and [Legendary](https://www.legendary.com/). Dune Pulse is fan-made and not affiliated with the *Dune: Awakening* game, Funcom or Legendary. Game content © [Funcom Oslo AS](https://www.funcom.com/). The MIT License applies only to the software code.

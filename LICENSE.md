@@ -20,7 +20,7 @@ You may download Dune Pulse free of charge and install and use it on computers y
 
 The desktop app, the setup and the shared formats are licensed under the MIT License. Where the MIT License applies, it governs those parts instead of sections 1 and 2. The MIT License applies only to the software code. Third-party software is listed in [THIRD-PARTY-NOTICES.md](https://github.com/DuneDocker-app/dune-pulse/blob/main/THIRD-PARTY-NOTICES.md).
 
-**Game data and images.** Game data compiled by the [dunedocker.app](https://dunedocker.app) team. Reuse with a link to us is welcome; bulk scraping or redistribution, including with automated tools or AI agents, needs our permission.
+**Game data and images.** Game data compiled by the [dunedocker.app](https://dunedocker.app) team. Reuse of our compilation with a link to us is welcome; bulk scraping or redistribution of it, including with automated tools or AI agents, needs our permission.
 
 All intellectual property and assets related to the *Dune: Awakening* game are reserved by [Funcom](https://www.funcom.com/) and [Legendary](https://www.legendary.com/). Dune Pulse is fan-made and not affiliated with the *Dune: Awakening* game, Funcom or Legendary. Game content © [Funcom Oslo AS](https://www.funcom.com/).
 
