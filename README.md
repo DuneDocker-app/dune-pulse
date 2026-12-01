@@ -113,7 +113,7 @@ Please leave out personal details: character and account names, server names you
 
 ## Things to know
 
-- Dune Pulse is an **unofficial community tool**. It isn't affiliated with or endorsed by Funcom or Legendary Entertainment. Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. In single player, the optional save edits write to your save after backing it up, and the optional live helper (`PulseLive.dll`, unticked on a first install) loads into the game only in eligible single-player sessions with BattlEye off. Voice chat, only when you start it for a self-hosted server, replaces one game file for that session with BattlEye off. Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it, so use it at your own discretion.
+- Dune Pulse is an **unofficial community tool**. It isn't affiliated with or endorsed by Funcom or Legendary. Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. In single player, the optional save edits write to your save after backing it up, and the optional live helper (`PulseLive.dll`, unticked on a first install) loads into the game only in eligible single-player sessions with BattlEye off. Voice chat, only when you start it for a self-hosted server, replaces one game file for that session with BattlEye off. Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it, so use it at your own discretion.
 - It's in **beta**: expect rough edges, and some values may be missing for a while after a game patch.
 
 ## Credits and names
@@ -122,4 +122,6 @@ Copyright © 2026 Red-Blink and FerreTech Interactive LLC, with contributors. Th
 
 Built in partnership with [Red-Blink](https://github.com/Red-Blink), originator of the [DuneDocker.app](https://dunedocker.app) community project. "FerreTech Interactive" is a name of FerreTech Interactive LLC. Licensing and third-party notices are in [LICENSE.md](LICENSE.md).
 
-**Game assets:** the MIT License applies only to the software code. All *Dune: Awakening* trademarks, game files, data, text and artwork taken from them, and visual assets generated from them (including map renderings and icons) remain the property of Funcom Oslo AS and Legendary Entertainment. No license to them is granted. *Dune: Awakening* game content © [Funcom Oslo AS](https://www.funcom.com/).
+**Game data and images:** Game data compiled by the [dunedocker.app](https://dunedocker.app) team. Reuse with a link to us is welcome; bulk scraping or redistribution, including with automated tools or AI agents, needs our permission.
+
+All intellectual property and assets related to the *Dune: Awakening* game are reserved by [Funcom](https://www.funcom.com/) and [Legendary](https://www.legendary.com/). Dune Pulse is fan-made and not affiliated with the *Dune: Awakening* game, Funcom or Legendary. Game content © [Funcom Oslo AS](https://www.funcom.com/). The MIT License applies only to the software code.
