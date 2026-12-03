@@ -22,6 +22,24 @@
 
 Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game, and in single player from your save, on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing about you. In single player, its optional tools can edit your save, after backing it up, and load a small helper into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session, and sends your microphone to the server's voice relay while you hold V.
 
+## What it does
+
+**Dashboard.** Your character at a glance while you play: health, water, stamina, energy, heat, armor and radiation, your position, map and zone (PvE or PvP), the vehicle you're in, what you're carrying, and storm and sandstorm timers. A strip above the cards warns when one of your bases is about to power down. With the game closed, it shows your last place, your play time today and this week, time in the Deep Desert, and time per character.
+
+**Overlay.** Optional widgets drawn over the game: vitals as bars or rings, compass and coordinates, speed, vehicle health, fuel, temperature and modules, your inventory, status effects, the storm and sandstorm countdowns, the time of day, your zone, base power, and a minimap centred on you. Arrange them from the **OVERLAY** page or over the game with Ctrl+Shift+F10, and show or hide them with Ctrl+Shift+F11.
+
+**MAP.** A tab for each map (Hagga Basin, Arrakeen, Harko Village, Polar Sink and the Deep Desert's sectors), opening on the one you're on, with you on it. In single player it adds the markers from your save, and it can show bases you've seen, as locations only.
+
+**PROGRESSION.** Your skill trees as the game draws them (read live, multiplayer included), and, in single player from your save: research, journeys and contracts, dungeons you've cleared, the Codex, and the Landsraad board. **ACHIEVEMENTS** lists the game's Steam achievements with when you unlocked each.
+
+**TOOLS.** Backups and restores of your single-player save, your inventory with real item names, and the [single-player tools](#single-player-tools): refill and repair, giving items, journeys, land claim, and teleport. You can also export a base as a backup for the Dune Docker console or as a blueprint, look inside blueprints and backups, and browse bases in 3D. [Voice chat](#voice-chat) for self-hosted servers is here too.
+
+**Characters.** Dune Pulse remembers each character on this PC (level, world, last place, bases and skills), so its pages stay filled in when the game is closed. Choose one in **LAST PLAYED**, or turn this off in **Settings**.
+
+**Updates and help.** **Update now** in About, release notes in the app, and **What's new** after each update. **Save diagnostics** puts Dune Pulse's logs in one zip with names and account details replaced, ready to attach to a [bug report](#reporting-a-problem-or-an-idea).
+
+All of this is in development builds; there's no public release yet. After a game update, some values may be missing until Dune Pulse catches up.
+
 This repository is where Dune Pulse is **downloaded** and where you **report problems and ideas**. The source code is kept in a separate repository.
 
 ## Download
