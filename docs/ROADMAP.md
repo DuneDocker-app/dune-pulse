@@ -1,0 +1,45 @@
+# Roadmap
+
+What Dune Pulse does today, what we're working on next, and what we're thinking about. Nothing here has a date: plans change as the game changes, and anything under "Being considered" may never happen.
+
+Dune Pulse is an unofficial community tool. It isn't affiliated with or endorsed by Funcom. Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it, so use it at your own discretion.
+
+## Available now
+
+In the development builds, on the way to the first public beta:
+
+- **Dashboard and overlay.** Health, water, stamina and energy, heat and cold, radiation, vehicle condition, your base's power and the storm timers, on the dashboard and as an overlay you arrange over the game, with bars or ring gauges and a minimap.
+- **Maps.** Hagga Basin, Arrakeen, Harko Village, Polar Sink and the Deep Desert's sectors, opening on the map your character is on.
+- **Progression.** Skill trees, research, the Codex, dungeons, the Landsraad and your Steam achievements, laid out like the game's own screens.
+- **Characters and sessions.** Every page follows the character you choose, with your play time and session history kept on your PC.
+- **Bases.** Base power-down alerts, and base export as a backup or a blueprint.
+- **Blueprints.** Look inside blueprints and base backups in 3D or as a plan, browse the Dune Docker community library, and in single player add a blueprint to your save.
+- **Single-player save tools.** Backups and restore, inventory, refill and repair, journeys and contracts, give items and more, each previewed first and written only after the game has saved.
+- **Voice chat** for self-hosted servers that run a voice relay ([guide](VOICE-CHAT.md)).
+
+The full list, with what's changed in each version, is in the release notes.
+
+## Next
+
+- **The first public beta.** A public download, after the current development builds have been tried in game on the latest game update.
+- **Base backup import.** Restore a base backup into your single-player save, to complete the base export and blueprint import already there.
+- **Base export on servers,** proven on large bases.
+- **Game Pass.** Dune Pulse can already show a Game Pass single-player save, read only. Full support (the dashboard, overlay and save tools) needs more testing on that version.
+
+## Being considered
+
+- **More overlay widgets:** a pointer to a destination you choose, vehicle cargo, a poise meter, frame rate and ping.
+- **More on the minimap:** the game's own map markers, switching levels in the hubs, and maps for caves and other places the game has no map for.
+- **Nearby creatures and points of interest** on the minimap.
+- **What your bases and containers hold.**
+- **Dune Docker servers.** Pairing Dune Pulse with a Dune Docker self-hosted server, so its owner can turn on extra features for their players, such as built-in voice chat or submitting a base design for the admins to approve.
+
+## What won't change
+
+- **Your data stays on your PC.** Dune Pulse uploads nothing about you or your game. Anything stored, such as characters, sessions and overlay layouts, is kept on your PC, and you can turn character memory off in Settings. Any future online feature would be opt-in and explained first.
+- **Other players are left out.** Dune Pulse doesn't read, show or store other players' positions, health, gear or identity. The exceptions are what the game already shows everyone, such as the Landsraad banners' top guilds and structures you've seen (behind a setting you can turn off). Seeing your own guild or team would be a setting, off by default, and on a paired Dune Docker server the owner sets the limit.
+- **Nothing writes to a server.** Changes are only ever made in single player.
+
+## Suggest something
+
+Ideas and bug reports are welcome in the [issue tracker](https://github.com/DuneDocker-app/dune-pulse/issues) or on the community Discord.
