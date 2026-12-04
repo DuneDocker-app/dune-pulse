@@ -38,7 +38,7 @@ Dune Pulse shows your expedition at a glance while you play: your vitals, the ve
 
 **Updates and help.** **Update now** in About, release notes in the app, and **What's new** after each update. **Save diagnostics** puts Dune Pulse's logs in one zip with names and account details replaced, ready to attach to a [bug report](#reporting-a-problem-or-an-idea).
 
-All of this is in development builds; there's no public release yet. After a game update, some values may be missing until Dune Pulse catches up.
+All of this is in development builds; there's no public release yet. After a game update, some values may be missing until Dune Pulse catches up. What's coming next, and what we're considering: the [roadmap](docs/ROADMAP.md).
 
 This repository is where Dune Pulse is **downloaded** and where you **report problems and ideas**. The source code is kept in a separate repository.
 
@@ -123,7 +123,7 @@ In development builds only, for now. On a self-hosted server that runs a voice r
 
 - **Bug report:** something doesn't work.
 - **Game update:** a Dune: Awakening patch stopped or changed what Dune Pulse shows. After a patch Dune Pulse tries to find its way around the new version by itself; when it can't, it says the build is unsupported and reads nothing. That's expected, but tell us.
-- **Feature request:** something you'd like it to do.
+- **Feature request:** something you'd like it to do. The [roadmap](docs/ROADMAP.md) lists what's already planned.
 
 Please leave out personal details: character and account names, server names you'd rather keep private, IP addresses and personal file paths.
 
