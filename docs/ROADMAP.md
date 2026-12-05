@@ -24,7 +24,7 @@ The full list, with what's changed in each version, is in the release notes.
 - **The first public beta.** A public download, after the current development builds have been tried in game on the latest game update.
 - **Base backup import.** Restore a base backup into your single-player save, to complete the base export and blueprint import already there.
 - **Base export on servers,** proven on large bases.
-- **Game Pass.** Dune Pulse can already show a Game Pass single-player save, read only. Full support (the dashboard, overlay and save tools) needs more testing on that version.
+- **Game Pass.** Dune Pulse shows the Game Pass single-player save, reads the game live for the dashboard and overlay, and its save tools work on the Game Pass save with the game closed. These have been checked on one PC so far. The live tools and voice chat need the Steam version.
 
 ## Being considered
 

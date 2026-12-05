@@ -40,6 +40,19 @@ Dune Pulse shows your expedition at a glance while you play: your vitals, the ve
 
 All of this is in development builds; there's no public release yet. After a game update, some values may be missing until Dune Pulse catches up. What's coming next, and what we're considering: the [roadmap](docs/ROADMAP.md).
 
+## Guides
+
+How to use each part of Dune Pulse, step by step: [all guides](docs/README.md).
+
+- [Getting started](docs/GETTING-STARTED.md): install, connect to the game, update and remove
+- [Dashboard and overlay](docs/DASHBOARD-AND-OVERLAY.md)
+- [Map and progression](docs/MAP-AND-PROGRESSION.md)
+- [Single-player tools](docs/SINGLE-PLAYER-TOOLS.md): backups, save edits and the live tools
+- [Bases and blueprints](docs/BASES-AND-BLUEPRINTS.md)
+- [Voice chat](docs/VOICE-CHAT.md)
+- [Troubleshooting and FAQ](docs/TROUBLESHOOTING.md)
+- [Privacy and how it works](docs/PRIVACY.md)
+
 This repository is where Dune Pulse is **downloaded** and where you **report problems and ideas**. The source code is kept in a separate repository.
 
 ## Download
