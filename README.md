@@ -20,7 +20,7 @@
 
 ---
 
-Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game, and in single player from your save, on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing about you. In single player, its optional tools can edit your save, after backing it up, and load a small helper into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session, and sends your microphone to the server's voice relay while you hold V.
+Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game, and in single player from your save, on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing about you. In single player, its optional tools can edit your save, after backing it up, and load Live Link, a small signed part of it, into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session, and sends your microphone to the server's voice relay while you hold V.
 
 ## What it does
 
