@@ -15,6 +15,8 @@ What to do when Dune Pulse doesn't show what you expect, and how to send a usefu
 | **NOT CONNECTED** on the dashboard, **OFFLINE** at the top | Dune Pulse can't reach its background service. Wait a few seconds: it reconnects by itself. If it stays, restart your PC. If it still stays, run the newest setup again and choose **Repair**, then send a bug report with diagnostics |
 | **This copy of Dune Pulse is not authorized…** | The app doesn't match the installed service. Install the newest Dune Pulse with its setup, then start it from the Start menu |
 | **DUNE: AWAKENING IS NOT RUNNING** while the game runs | Make sure you started the game as the same Windows user who installed Dune Pulse. Only one copy of the game can be running |
+| **Only one copy of the game can run for Dune Pulse to work; close one** | Steam and Game Pass, or two copies of the same version, are running together. Close one. Your save stays readable meanwhile |
+| The game was just installed but Dune Pulse doesn't see it | Use **Settings › Game installs › Scan for new Dune: Awakening installations** |
 | **FINDING YOUR GAME'S DATA** | This can take up to a minute after the game starts. Your vitals appear once you're in the world |
 | **SETTING UP FOR THIS GAME VERSION** | Normal after a game update: it happens once per version and can take up to a minute |
 | **CAN'T READ THE GAME RIGHT NOW**, or an unsupported build on LOGS | Usually a game update Dune Pulse couldn't set itself up for. It reads nothing until it can. Report it with the **Game update** form; a Dune Pulse update usually follows |
@@ -22,8 +24,9 @@ What to do when Dune Pulse doesn't show what you expect, and how to send a usefu
 | Maps are blank, or the banner **Maps need Microsoft's WebP Image Extension** | Install the free WebP Image Extension from the Microsoft Store (**Open Microsoft Store**), then restart Dune Pulse |
 | The overlay doesn't show over the game | Set the game's window mode to **Borderless** or **Windowed** in its video settings. Exclusive fullscreen draws over the overlay. See [Overlay](DASHBOARD-AND-OVERLAY.md#overlay) |
 | Ctrl+Shift+F10 or F11 does nothing | Another program holds that shortcut. Use **Edit layout** and **Show overlay** on the OVERLAY page instead |
-| A save tool says **Not allowed** | Hover it for why: usually the game is in a world (edits wait for the main menu or for the game to close) or still saving. See [Single-player tools](SINGLE-PLAYER-TOOLS.md#when-save-edits-can-run) |
-| **Live tools are off…** | The live tools need single player with BattlEye off, in a world. The message says which part is missing |
+| A save tool says **Not allowed** | Hover it for why: usually the game is in a world (edits wait for the main menu or for the game to close) or still saving. With the Game Pass version, the game must be closed, not at the menu. See [Single-player tools](SINGLE-PLAYER-TOOLS.md#when-save-edits-can-run) |
+| **Live tools are off…** | The live tools need single player with BattlEye off, in a world. The message says which part is missing. With the Game Pass version, start the game with **Start without BattlEye** on the dashboard |
+| The **LIVE LINK** light is red | Live Link couldn't load into the game. Click the light to try again, or restart the game |
 | The 3D view of a base is blank | Use **⋯ › Reload the 3D view** on the Blueprints page |
 | Update says **CLOSE THE GAME TO UPDATE** | Close Dune: Awakening, then choose **Update now** again |
 | **UPDATE FAILED** | Choose the red pill: it says what setup reported and what to do. Nothing was changed |
@@ -46,7 +49,7 @@ Research, dungeons, the Codex and most of the Landsraad come from your single-pl
 Dune Pulse tries to set itself up for each new game version by itself. When it can't, it says so and reads nothing until an update of Dune Pulse catches up. Please report it with the **Game update** form.
 
 **Does it work with the Game Pass version?**
-Mostly. Dune Pulse shows the Game Pass single-player save, the dashboard and overlay read the game live, and the save tools work on the Game Pass save with the game closed. The live tools and voice chat need the Steam version.
+Mostly. Dune Pulse shows the Game Pass single-player save, and the dashboard and overlay read the game live. The save tools work on the Game Pass save with the game closed (not at the main menu, because the game hands its save to Xbox only when it closes). The live tools work when you start the game with **Start without BattlEye** on the dashboard. Voice chat needs the Steam version.
 
 ## Sending a bug report
 

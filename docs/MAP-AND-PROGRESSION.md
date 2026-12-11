@@ -9,12 +9,15 @@ The **MAP** page has a tab for each map: **HAGGA BASIN**, **ARRAKEEN** (upper an
 ### What's on it
 
 - **Every map:** the game's own places, the bases you've seen, and you.
-- **Hagga Basin in single player,** from your save: your bases and vehicles, the map's markers (undiscovered ones faded), spice and flour sand fields, zones and hazards (quicksand, drumsand, radiation), and where you were when the game last saved.
+- **Hagga Basin:** shipwrecks and trade posts are drawn on the map.
+- **Hagga Basin in single player,** from your save: your bases and vehicles, the map's markers (places you haven't discovered are grey), spice and flour sand fields, zones and hazards (quicksand, drumsand, radiation), and where you were when the game last saved.
 - **Deep Desert:** its sectors as a grid, A to I south to north and 1 to 9 west to east, with yours filled in. There's no map art for it yet.
 
 ### The key
 
 The side column's **KEY** turns layers on and off: **Zones**, **Hazards** and **Undiscovered** (Hagga Basin), and **Places**, **Enemies**, **Resources** and **Other bases**. **STATUS** says where the map's data comes from and how old it is.
+
+On Hagga Basin in single player, regions shaded as **not entered yet** follow the game's own fog. To clear the fog or survey a map, see [Map reveal](SINGLE-PLAYER-TOOLS.md#map-reveal).
 
 ### Getting around
 
@@ -38,6 +41,7 @@ The **PROGRESSION** page shows your own character's progress: your level and XP,
 | --- | --- | --- |
 | **SKILLS** | Live, while you play | Live, or from your save |
 | **RESEARCH** | — | From your save |
+| **JOURNEYS** | — | From your save |
 | **ACHIEVEMENTS** | Yes | Yes, plus ones done in your save |
 | **DUNGEONS** | — | From your save |
 | **CODEX** | — | From your save |
@@ -50,6 +54,10 @@ Single-player-only tabs say so in multiplayer. Your save is read at the main men
 ### Skills
 
 Your skill trees as the game draws them. Hover a module for its level and cost. Your equipped abilities and techniques are listed too. With the game closed, Dune Pulse shows them from your save, or as it last saw them.
+
+### Journeys
+
+Your journeys and contracts, read only, under the game's own groups, with Landsraad tasks by type. Search for a journey, a step or a contract as the game names it; open a step on its own page, with a trail back. When a change could be made right now, **Change in TOOLS ›** opens it in [Journeys and contracts](SINGLE-PLAYER-TOOLS.md#journeys-and-contracts). *Not yet tried in the app.*
 
 ### Research
 

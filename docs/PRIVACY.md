@@ -67,7 +67,7 @@ A driver runs with the most privileges on a PC, so it's the most tightly control
 - **Gentle.** Reading is limited and spread out so it doesn't affect the game's performance.
 - **Updates are checked.** The app accepts a download only if it matches the release list's fingerprint and size and is newer than what you have, and setup only installs a file signed by FerreTech Interactive LLC.
 
-The optional **live helper** is signed by FerreTech Interactive LLC too. Setup checks its fingerprint and signer and installs it where only administrators can change it. Dune Pulse loads it only in single player with BattlEye off.
+The optional **Live Link** is signed by FerreTech Interactive LLC too. Setup checks its fingerprint and signer and installs it where only administrators can change it. Dune Pulse loads it only in single player with BattlEye off.
 
 **What this doesn't cover.** These checks prove which Dune Pulse programs are running. They don't make a PC that's already compromised safe.
 

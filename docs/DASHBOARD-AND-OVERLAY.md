@@ -35,7 +35,8 @@ Your character at a glance while you play, in Dune Pulse's window or drawn over 
 
 ### With the game closed
 
-- **LAST PLAYED:** up to three characters, with type, world, level, last place and when. Click one to show what Dune Pulse remembers of it ([characters](GETTING-STARTED.md#characters)).
+- **Start-up steps:** until you're in the world, a list shows what Dune Pulse is doing: connecting, finding the game and its version, the game's data, and the world.
+- **LAST PLAYED:** its own card, with up to three characters: type, world, level, last place and when, and a warning under one whose base is about to power down. Click one to show what Dune Pulse remembers of it ([characters](GETTING-STARTED.md#characters)).
 - **PLAY TIME:** today, the last 7 days, time in the Deep Desert and time per character.
 - **At the game's main menu,** the PLAYER card becomes **CHARACTER SELECT**. It shows that character's last place and vitals, last vehicle, bases and sessions.
 
@@ -75,7 +76,7 @@ Choose them on the OVERLAY page.
 - **Status effects:** radiation, heat, cold and spice while they build up.
 - **Inventory:** your backpack's slots and volume.
 - **Navigation and world:** compass, coordinates, minimap, radiation, zone (PvE/PvP), sandstorm warning, next storm, base power, sun dial, and shelter and sun.
-- **Vehicle:** status and modules, fuel, temperature and speed.
+- **Vehicle:** status and modules, fuel, temperature and speed. Beside Vehicle status, **Combine repeats** shows one row for modules you have several of, such as an ornithopter's wings, with the lowest of them; **Every module** (the default) lists each one.
 
 **When shown** sets, for each widget, whether it shows on foot, in a vehicle or in build mode. By default widgets hide in build mode. Further options:
 
@@ -98,12 +99,14 @@ You can edit the layout without the game running. The layout is kept on this PC 
 
 ### Minimap
 
-North is up, and a gold arrow shows you. It has maps for Hagga Basin, Arrakeen (upper and lower), Harko Village and Polar Sink, but none for the Deep Desert yet. It zooms from 2 km across down to 100 m. In single player on Hagga Basin, it adds your save's markers and bases, using the MAP page's filters. It also draws an approaching sandstorm's front.
+The minimap is off until you tick it under **Navigation and world**. North is up, and a gold arrow shows you. It has maps for Hagga Basin, Arrakeen (upper and lower), Harko Village and Polar Sink, but none for the Deep Desert yet. It zooms from 2 km across down to 100 m. On Hagga Basin it shows shipwrecks and trade posts, and in single player it adds your save's markers and bases, using the MAP page's filters. It also draws an approaching sandstorm's front, except in the Deep Desert.
+
+The minimap is drawn by your graphics card in its own window, so it moves smoothly. If it gives you trouble, tick **Use the classic minimap drawing** under **WINDOW** on the OVERLAY page. The classic drawing is also used while you edit the layout, with OBS capture on, or if the graphics-card drawing can't run.
 
 The maps need Microsoft's free **WebP Image Extension**; Dune Pulse tells you if it's missing.
 
 ### Known limits
 
 - The overlay's numbers haven't all been compared with the game's own display yet. **Health (unconfirmed)** for vehicles is off by default for that reason.
-- **Try the new minimap drawing (prototype)** is an experiment, off by default.
+- The graphics-card minimap (now the default), its sandstorm, and **Combine repeats** haven't been tried in game yet.
 - The overlay may pause for about half a second the first time it appears in a session.

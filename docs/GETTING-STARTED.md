@@ -36,7 +36,11 @@ Setup installs the app, a background service that reads the game and a small rea
 
 ## First run
 
-Start **Dune Pulse** from the Start menu, then start the game. Dune Pulse finds it by itself and reconnects after a drop.
+Start **Dune Pulse** from the Start menu, then start the game. Dune Pulse finds it by itself and reconnects after a drop. Its pages show **Loading…** for a moment while it looks for your Dune installs.
+
+Until you're in the world, the dashboard lists what Dune Pulse is doing, one step at a time: connecting to its service, finding the game, checking the game version, finding the game's data, and entering the world. A step that needs you turns amber and says why.
+
+**Only one copy of the game can run** for Dune Pulse to work. If Steam and Game Pass, or two copies of the same version, are running together, close one.
 
 The pill at the top tells you where things stand:
 
@@ -44,6 +48,7 @@ The pill at the top tells you where things stand:
 | --- | --- |
 | **LIVE** | Reading the game |
 | **LOADING** | The game is loading, or Dune Pulse is setting up for a new game version |
+| **GAME FOUND** | The game is running and Dune Pulse is getting ready to read it |
 | **WAITING** | At the menu, or the game can't be read right now (hover for why) |
 | **NO GAME** | Dune: Awakening isn't running |
 | **OFFLINE** | Not connected to Dune Pulse's background service |
@@ -57,21 +62,23 @@ Beside it, a shield shows whether BattlEye is on (gold) or off (green, struck th
 | Page | What's there |
 | --- | --- |
 | **DASHBOARD** | Your character, world, vehicle and base; with the game closed, your last-played characters and play time ([guide](DASHBOARD-AND-OVERLAY.md)) |
-| **PROGRESSION** | Skills, research, achievements, dungeons, the Codex and the Landsraad ([guide](MAP-AND-PROGRESSION.md#progression)) |
+| **PROGRESSION** | Skills, research, journeys, achievements, dungeons, the Codex and the Landsraad ([guide](MAP-AND-PROGRESSION.md#progression)) |
 | **MAP** | A tab for each map, with you on it ([guide](MAP-AND-PROGRESSION.md#map)) |
+| **TOOLS** | Single-player save tools, live tools, vehicles, map reveal, blueprints and voice chat ([single-player tools](SINGLE-PLAYER-TOOLS.md), [bases and blueprints](BASES-AND-BLUEPRINTS.md), [voice chat](VOICE-CHAT.md)) |
 | **OVERLAY** | Widgets drawn over the game ([guide](DASHBOARD-AND-OVERLAY.md#overlay)) |
-| **TOOLS** | Single-player save tools, blueprints and voice chat ([single-player tools](SINGLE-PLAYER-TOOLS.md), [bases and blueprints](BASES-AND-BLUEPRINTS.md), [voice chat](VOICE-CHAT.md)) |
 | **LOGS** | What Dune Pulse has been doing, and **Save diagnostics…** for a bug report ([troubleshooting](TROUBLESHOOTING.md)) |
 
-The footer's lights show the background service (**BRIDGE**), the driver (**DRIVER**) and, when installed, the live helper (**HELPER**) and voice client (**VOICE**). Hover one for its status. The gear opens **Settings**; the info icon opens **About**.
+The footer's lights show the background service (**BRIDGE**), the driver (**DRIVER**) and, when installed, Live Link (**LIVE LINK**) and voice client (**VOICE**). Hover one for its status. The gear opens **Settings**; the info icon opens **About**.
 
 ## Characters
 
-Dune Pulse remembers each of your characters on this PC: level, world, last place, bases, skills and recent sessions. With the game closed, the dashboard's **LAST PLAYED** list shows up to three. Click one to see what Dune Pulse remembers of it across the dashboard, PROGRESSION and MAP; click again to stop. The character you play takes over as soon as the game shows one.
+Dune Pulse remembers each of your characters on this PC: level, world, last place, bases, skills and recent sessions. With the game closed, the dashboard's **LAST PLAYED** card shows up to three. Click one to see what Dune Pulse remembers of it across the dashboard, PROGRESSION and MAP; click again to stop. The character you play takes over as soon as the game shows one.
 
 To turn this off, untick **Remember my characters on this PC** in **Settings › Characters**. That deletes what was remembered. **Session history** there lists your sessions and can delete them.
 
-If you play more than one version of the game (Steam, Steam PTC or Game Pass), a **GAME** switch appears on the dashboard. While the game runs, Dune Pulse follows the one you play.
+If you play more than one version of the game (Steam, Steam PTC or Game Pass), a **GAME** switch appears on the dashboard. While the game runs, Dune Pulse follows the one you play. If you install the game while Dune Pulse is open, use **Settings › Game installs › Scan for new Dune: Awakening installations**.
+
+**Game Pass:** with the Game Pass version shown and the game closed, the dashboard has a **Start without BattlEye** button. It starts the game for single player, so the [live tools](SINGLE-PLAYER-TOOLS.md#live-tools) can work. To play online, start the game from the Xbox app instead.
 
 ## Updates
 
