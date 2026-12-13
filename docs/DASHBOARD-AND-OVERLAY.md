@@ -60,11 +60,15 @@ The overlay hides itself over game menus, cutscenes and loading screens, at the 
 
 ### Shortcuts
 
+These are the default keys. Change any of them in **Settings › KEYS**: click a key, then press the new one. A key without Ctrl, Alt or Shift must be a function key, and **Reset keys to defaults** puts them all back. Changing keys hasn't been tried in game yet.
+
 | Keys | What they do |
 | --- | --- |
 | **Ctrl+Shift+F10** | Edit the layout, and finish editing |
 | **Ctrl+Shift+F11** | Show or hide the overlay |
 | **Ctrl+Shift+Plus / Minus** | Zoom the minimap |
+| **F8** | Open or close the [Admin panel](SINGLE-PLAYER-TOOLS.md#admin-panel) (in game with Live Link loaded: single player, or a Dune Docker server after **Request admin**; Esc also closes it). It closes itself when you leave the world. Held only while the game is in front, so F8 still works in other programs. The panel is used with the mouse: opening it frees the cursor and puts it on the panel |
+| **F9** | Turn the Admin panel's **Fly** switch on or off (in game, with Live Link loaded) |
 
 They work with the game in front. If another program holds them, use the buttons on the OVERLAY page.
 
@@ -87,19 +91,19 @@ Choose them on the OVERLAY page.
 
 ### Arranging it
 
-Press **Ctrl+Shift+F10**, or **Edit layout** on the OVERLAY page. While editing, the game doesn't get your clicks.
+Press the Edit layout key (**Ctrl+Shift+F10** by default), or **Edit layout** on the OVERLAY page. While editing, the game doesn't get your clicks.
 
 - **Drag** a widget to move it. It docks to the screen's edges and centre and to other widgets; hold **Alt** to move it freely.
 - **Drag the grip** on its right edge to resize it.
 - Rings on one side move together; hold **Shift** to move one alone.
 - **Right-click** a widget to put it back where it started.
-- **Ctrl+Shift+F10** again finishes. **Reset layout** on the page resets everything.
+- The same key again finishes. **Reset layout** on the page resets everything.
 
 You can edit the layout without the game running. The layout is kept on this PC only.
 
 ### Minimap
 
-The minimap is off until you tick it under **Navigation and world**. North is up, and a gold arrow shows you. It has maps for Hagga Basin, Arrakeen (upper and lower), Harko Village and Polar Sink, but none for the Deep Desert yet. It zooms from 2 km across down to 100 m. On Hagga Basin it shows shipwrecks and trade posts, and in single player it adds your save's markers and bases, using the MAP page's filters. It also draws an approaching sandstorm's front, except in the Deep Desert.
+The minimap is on unless you untick it under **Navigation and world**; if you had it off in an earlier version, it is turned on once. North is up, and a gold arrow shows you. It has maps for Hagga Basin, Arrakeen (upper and lower), Harko Village and Polar Sink, but none for the Deep Desert yet. It zooms from 2 km across down to 100 m. On Hagga Basin it shows shipwrecks and trade posts, and in single player it adds your save's markers and bases, using the MAP page's filters. It also draws an approaching sandstorm's front, except in the Deep Desert.
 
 The minimap is drawn by your graphics card in its own window, so it moves smoothly. If it gives you trouble, tick **Use the classic minimap drawing** under **WINDOW** on the OVERLAY page. The classic drawing is also used while you edit the layout, with OBS capture on, or if the graphics-card drawing can't run.
 
@@ -108,5 +112,6 @@ The maps need Microsoft's free **WebP Image Extension**; Dune Pulse tells you if
 ### Known limits
 
 - The overlay's numbers haven't all been compared with the game's own display yet. **Health (unconfirmed)** for vehicles is off by default for that reason.
-- The graphics-card minimap (now the default), its sandstorm, and **Combine repeats** haven't been tried in game yet.
+- The graphics-card minimap (now the default) and its sandstorm haven't been tried in game yet.
 - The overlay may pause for about half a second the first time it appears in a session.
+- While any Admin panel switch is on, an **ADMIN** badge on the overlay lists them.

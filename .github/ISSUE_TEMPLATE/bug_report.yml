@@ -8,7 +8,9 @@ body:
       value: |
         Thanks for the report. This repository is **public**: please leave out character and account names, IP addresses and personal file paths, and replace them with something neutral ("my character", "my PC").
 
-        A **security** problem? Don't open an issue: report it privately as [SECURITY.md](https://github.com/Ferretech-Interactive/dune-pulse/blob/main/SECURITY.md) describes. Values that stopped after a **Dune: Awakening patch**? Use the **Game update** form.
+        A **security** problem? Don't open an issue: report it privately as [SECURITY.md](https://github.com/DuneDocker-app/dune-pulse/blob/main/SECURITY.md) describes. Values that stopped after a **Dune: Awakening patch**? Use the **Game update** form.
+
+        Easiest: in Dune Pulse, open **LOGS › Save diagnostics…** and choose **Report a problem**. It fills in parts of this form; save the zip and drag it into "What happened?".
   - type: dropdown
     id: area
     attributes:
@@ -18,6 +20,13 @@ body:
         - Dune Pulse won't start or connect
         - Wrong or missing values in the dashboard
         - Character select / remembered characters
+        - Overlay or minimap
+        - Map or progression
+        - Single-player save tools
+        - Live tools / Live Link / Admin panel
+        - Bases and blueprints
+        - Voice chat
+        - Settings or keys
         - Something else
     validations:
       required: true
@@ -47,7 +56,7 @@ body:
     attributes:
       label: Dune Pulse version
       description: From **About**, or the setup file name.
-      placeholder: 0.1.62-beta
+      placeholder: 0.1.75-dev.13
     validations:
       required: true
   - type: input
@@ -65,12 +74,13 @@ body:
         - On the main menu / character select
         - Loading
         - Not running
+        - Started without BattlEye (single player)
   - type: textarea
     id: logs
     attributes:
       label: Log lines (optional)
       description: |
-        Helpful logs: the **LOGS** tab in Dune Pulse; for install problems, `%ProgramData%\DunePulse\Setup\launcher.log` and the newest `setup-*.log`. Paste only the relevant lines, and remove names and paths first.
+        Helpful logs: the **LOGS** tab in Dune Pulse, or the zip from **LOGS › Save diagnostics…**; for install problems, `%ProgramData%\DunePulse\Setup\launcher.log` and the newest `setup-*.log`. Paste only the relevant lines, and remove names and paths first.
       render: text
   - type: checkboxes
     id: confirm

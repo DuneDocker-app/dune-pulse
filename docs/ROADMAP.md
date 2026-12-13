@@ -15,7 +15,7 @@ In the development builds, on the way to the first public beta:
 - **Bases.** Base power-down alerts, and base export as a backup or a blueprint.
 - **Blueprints.** Look inside blueprints and base backups in 3D or as a plan, browse the Dune Docker community library, and in single player add a blueprint to your save.
 - **Single-player save tools.** Backups and restore, inventory, refill and repair, journeys and contracts, give items and more, each previewed first and written only after the game has saved.
-- **Live tools** in single player with BattlEye off: teleport and travel, give items with augments, vehicle kits and spawning a vehicle, journeys in game, and Map reveal to survey a map or clear its fog. Optional, through Live Link.
+- **Live tools** in single player with BattlEye off: teleport and travel, give items with augments, vehicle kits and spawning a vehicle, journeys in game, Map reveal to survey a map or clear its fog, and an Admin panel over the game (F8 by default). Optional, through Live Link.
 - **Voice chat** for self-hosted servers that run a voice relay ([guide](VOICE-CHAT.md)).
 
 The full list, with what's changed in each version, is in the release notes.
@@ -33,13 +33,13 @@ The full list, with what's changed in each version, is in the release notes.
 - **More on the minimap:** the game's own map markers, switching levels in the hubs, and maps for caves and other places the game has no map for.
 - **Nearby creatures and points of interest** on the minimap.
 - **What your bases and containers hold.**
-- **Dune Docker servers.** Pairing Dune Pulse with a Dune Docker self-hosted server, so its owner can turn on extra features for their players, such as built-in voice chat or submitting a base design for the admins to approve.
+- **Dune Docker servers.** Pairing Dune Pulse with a Dune Docker self-hosted server, so its owner can turn on extra features for their players, such as built-in voice chat or submitting a base design for the admins to approve. The Admin panel already works on Dune Docker servers whose owner has made you an admin (new, and little tested).
 
 ## What won't change
 
 - **Your data stays on your PC.** Dune Pulse uploads nothing about you or your game. Anything stored, such as characters, sessions and overlay layouts, is kept on your PC, and you can turn character memory off in Settings. Any future online feature would be opt-in and explained first.
 - **Other players are left out.** Dune Pulse doesn't read, show or store other players' positions, health, gear or identity. The exceptions are what the game already shows everyone, such as the Landsraad banners' top guilds and structures you've seen (behind a setting you can turn off). Seeing your own guild or team would be a setting, off by default, and on a paired Dune Docker server the owner sets the limit.
-- **Nothing writes to a server.** Changes are only ever made in single player.
+- **Nothing writes to an official server.** Changes are made in single player, or on a Dune Docker server whose owner has made you an admin, with BattlEye off.
 
 ## Suggest something
 

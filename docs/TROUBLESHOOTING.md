@@ -23,7 +23,8 @@ What to do when Dune Pulse doesn't show what you expect, and how to send a usefu
 | Some values show **—** | Not every value is read on every game version or in every mode. Dune Pulse never makes up a value; it leaves it empty |
 | Maps are blank, or the banner **Maps need Microsoft's WebP Image Extension** | Install the free WebP Image Extension from the Microsoft Store (**Open Microsoft Store**), then restart Dune Pulse |
 | The overlay doesn't show over the game | Set the game's window mode to **Borderless** or **Windowed** in its video settings. Exclusive fullscreen draws over the overlay. See [Overlay](DASHBOARD-AND-OVERLAY.md#overlay) |
-| Ctrl+Shift+F10 or F11 does nothing | Another program holds that shortcut. Use **Edit layout** and **Show overlay** on the OVERLAY page instead |
+| The Edit layout or Hide overlay key (Ctrl+Shift+F10 / F11 by default) does nothing | Another program holds it. Choose another key in **Settings › KEYS**, or use **Edit layout** and **Show overlay** on the OVERLAY page |
+| F8 does nothing, or the Admin panel is greyed | It needs Live Link loaded: single player with BattlEye off, or a Dune Docker server with BattlEye off. On a server, press **Request admin**; the server's owner must add you to its admin list in the Dune Docker Console |
 | A save tool says **Not allowed** | Hover it for why: usually the game is in a world (edits wait for the main menu or for the game to close) or still saving. With the Game Pass version, the game must be closed, not at the menu. See [Single-player tools](SINGLE-PLAYER-TOOLS.md#when-save-edits-can-run) |
 | **Live tools are off…** | The live tools need single player with BattlEye off, in a world. The message says which part is missing. With the Game Pass version, start the game with **Start without BattlEye** on the dashboard |
 | The **LIVE LINK** light is red | Live Link couldn't load into the game. Click the light to try again, or restart the game |
@@ -34,7 +35,7 @@ What to do when Dune Pulse doesn't show what you expect, and how to send a usefu
 ## FAQ
 
 **Will Dune Pulse get me banned?**
-Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. It sends no keyboard or mouse input. The single-player tools that change things only work in single player, and the live tools only with BattlEye off. Dune Pulse is an unofficial community tool: neither Funcom nor BattlEye has an official position on it, so use it at your own discretion.
+Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. It sends no keyboard or mouse input. The single-player tools that change things only work in single player, and the live tools only with BattlEye off. The Admin panel on a server works only on a self-hosted Dune Docker server with BattlEye off; never use it on official servers. Dune Pulse is an unofficial community tool: neither Funcom nor BattlEye has an official position on it, so use it at your own discretion.
 
 **Does it slow the game down?**
 Reading is limited and spread out so it doesn't affect the game's performance. If you notice a difference, report it with diagnostics.

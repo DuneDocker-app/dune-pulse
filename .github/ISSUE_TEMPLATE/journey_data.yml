@@ -9,7 +9,7 @@ body:
       value: |
         Dune Pulse's journey and contract edits use data made from the game's own files. After a patch it checks that data against your installed game, and locks the edits it can no longer vouch for, so nothing wrong is written to your save. That's expected and safe; this report helps us update the data quickly.
 
-        Use **Report this** in Dune Pulse (TOOLS › Save edits › Journeys and contracts): it fills in the report below. Before submitting, check whether an issue already exists for the same game build and add to it instead.
+        Use **Report this** in Dune Pulse (TOOLS › Single-Player › Journeys and contracts): it fills in the report below. While you wait for new data, **Continue anyway…** there unlocks the edits at your own risk (keep a backup). Before submitting, check whether an issue already exists for the same game build and add to it instead.
 
         The report holds only version numbers, the game's own journey and contract names, and file hashes. Leave out character and account names, and never attach your save.
   - type: textarea

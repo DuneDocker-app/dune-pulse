@@ -72,7 +72,7 @@ If you are ever unsure, use Steam's **Verify integrity of game files**. It alway
 - **In `%LOCALAPPDATA%\GmeProxy`:** the voice client's own logs and the relays it has connected to. Dune Pulse keeps the newest 10 logs, up to 25 MB in all, and deletes older ones. You can delete them all on the page.
 - **Uninstalling Dune Pulse** puts the original file back first, and stops if it can't.
 
-Dune Pulse installs only a voice client whose fingerprint is in a list signed for Dune Pulse, and only over a game file it recognizes. After a game update, voice may be unavailable until that update has been checked.
+Dune Pulse installs only a voice client whose fingerprint is in a list signed for Dune Pulse, and only over a game file it recognizes. If a game update only re-signs the game's voice file without changing it, Dune Pulse still recognizes it by its contents and its publisher's signature. After a game update that changes it, voice may be unavailable until that update has been checked.
 
 ## Privacy
 

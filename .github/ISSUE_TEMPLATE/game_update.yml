@@ -14,7 +14,7 @@ body:
     id: patch
     attributes:
       label: Game patch
-      description: "The patch name or date, and the Steam build ID if you know it (Steam → Dune: Awakening → Properties → Updates)."
+      description: "The patch name or date, and the Steam build ID (Steam → Dune: Awakening → Properties → Updates) or the Game Pass version, if you know it."
       placeholder: "Patch of 2026-10-21, build 26050941"
     validations:
       required: true
@@ -41,12 +41,17 @@ body:
         - label: Bases
         - label: Storm or world
         - label: Character select
+        - label: Overlay or minimap
+        - label: Single-player save tools
+        - label: Live tools / Admin panel
+        - label: Journeys
+        - label: Voice chat
   - type: input
     id: version
     attributes:
       label: Dune Pulse version
       description: From **About**.
-      placeholder: 0.1.62-beta
+      placeholder: 0.1.75-dev.13
     validations:
       required: true
   - type: textarea

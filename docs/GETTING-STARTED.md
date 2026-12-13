@@ -29,7 +29,7 @@ Get-AuthenticodeSignature .\DunePulseSetup-<version>.exe | Format-List Status, S
    - **Dune: Awakening**: close the game, then choose **Check again**.
    - **Dune Pulse**: if the app is open, choose **Close Dune Pulse**.
    - **Existing install**: whether this is a new install, an update or a repair.
-5. **Also install the live tools (Live teleport)** is offered by setups that carry them, and is unticked on a first install. They work only in single player with BattlEye off; leave the box empty if you don't want live features while you play single player. See [Single-player tools](SINGLE-PLAYER-TOOLS.md#live-tools).
+5. **Also install the live tools (Live teleport)** is offered by setups that carry them, and is unticked on a first install. They work only in single player with BattlEye off (and the Admin panel on Dune Docker servers with BattlEye off); leave the box empty if you don't want live features while you play single player. See [Single-player tools](SINGLE-PLAYER-TOOLS.md#live-tools).
 6. Choose **Install**. When it says **Dune Pulse is ready**, leave **Open Dune Pulse now** ticked and choose **Finish**.
 
 Setup installs the app, a background service that reads the game and a small read-only driver. If anything fails, it puts everything back as it was, and **Open setup log** shows what happened.
@@ -74,7 +74,7 @@ The footer's lights show the background service (**BRIDGE**), the driver (**DRIV
 
 Dune Pulse remembers each of your characters on this PC: level, world, last place, bases, skills and recent sessions. With the game closed, the dashboard's **LAST PLAYED** card shows up to three. Click one to see what Dune Pulse remembers of it across the dashboard, PROGRESSION and MAP; click again to stop. The character you play takes over as soon as the game shows one.
 
-To turn this off, untick **Remember my characters on this PC** in **Settings › Characters**. That deletes what was remembered. **Session history** there lists your sessions and can delete them.
+To turn this off, untick **Remember my characters on this PC** in **Settings › GENERAL › Characters**. That deletes what was remembered. **Session history** there lists your sessions and can delete them.
 
 If you play more than one version of the game (Steam, Steam PTC or Game Pass), a **GAME** switch appears on the dashboard. While the game runs, Dune Pulse follows the one you play. If you install the game while Dune Pulse is open, use **Settings › Game installs › Scan for new Dune: Awakening installations**.
 

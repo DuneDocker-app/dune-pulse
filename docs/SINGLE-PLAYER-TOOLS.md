@@ -2,7 +2,7 @@
 
 Dune Pulse can back up your single-player save, show what's in it, and make a few changes to it. Its optional live tools can also act in the game while you play single player with BattlEye off.
 
-> **Single player only.** Nothing here changes an online character or writes to a server. Save edits back up your save first, and **Restore** under Backups undoes them.
+> **Single player only.** Nothing here changes an online character or writes to a server, except the [Admin panel on a Dune Docker server](#on-a-dune-docker-server). Save edits back up your save first, and **Restore** under Backups undoes them.
 
 The tools are under **TOOLS › Single-Player**. In multiplayer, that page shows what the tools can do once you play single player.
 
@@ -29,6 +29,7 @@ Each tool carries a tag. Hover it for what it means.
 | **Land claim** | SAVE | Expand or shrink a base's claim |
 | **Give items** | LIVE · SAVE | Add items in the game while you play, or into your save |
 | **Vehicles** | LIVE · SAVE | Spawn a whole vehicle in game, or get every part a vehicle needs, in game or into your save |
+| **Admin** | LIVE | The [Admin panel](#admin-panel)'s switches: god mode, flight, no thirst, frozen time and more |
 | **Refill at launch** | SETTINGS | Choose Refill and repair's jobs, and whether it runs when Dune Pulse starts |
 | **Queued edits** | SAVE | Edits waiting for the game to reach the main menu |
 
@@ -90,7 +91,7 @@ Press **Refill and repair…**, check the list of changes, then confirm. Each li
 Search for a journey, a step or a contract as the game names it, then **Complete…** or **Reset…**. Completing gives what the game would: XP (with your world's XP setting), the skill points and intel of the levels it brings, tags, recipes and items. Resetting takes them back.
 
 - Completing something that unlocks a Steam achievement warns you first and asks you to confirm again.
-- If the game's data doesn't match your installed game, edits are locked, and **Report this…** lets you tell us.
+- If the game's data doesn't match your installed game, edits are locked, and **Report this…** lets you tell us. After a game update you can choose **Continue anyway…** to unlock them at your own risk, for that game version only; **Lock again** undoes it. If Dune Pulse couldn't check your game version at all, edits stay locked.
 - With the live tools loaded, the buttons become **Complete in game…** and **Reset in game…**: journeys change in the game itself, without a backup, and a live reset doesn't take back rewards. Contracts still change in your save at the main menu.
 
 ## Teleport and travel
@@ -139,16 +140,28 @@ Under **Single-Player › Vehicles**: a vehicle's parts to put together yourself
 
 *The whole-map survey has been tried in game on Polar Sink and in the Deep Desert. Clearing chosen areas hasn't been tried from Dune Pulse yet.*
 
+## Admin panel
+
+In game, with Live Link loaded, the Admin panel key (**F8** by default) opens an Admin panel over the game, laid out like the GM Menu mod. Its switches include God mode, Fly, No thirst, Freeze time, Infinite durability, No cold, Invisible to NPCs, Speed boost, No spice addiction, Full stamina, Full power and Infinite ammo. Sliders set speed, hydration, health, the time of day and how fast time passes, and presets turn a set of switches on (**Reset All Flags** turns them off). Its Items, gear set, vehicle, teleport and water tabs use Dune Pulse's own live tools, and the item list filters and sorts by tier. Controls that don't work are greyed with the reason. The Fly key (**F9** by default) turns Fly on or off.
+
+*Tried in game on one PC: Infinite ammo, Full Health, the speed slider and the time controls. The other switches, the presets and the tier filter haven't been tried yet. Invisible to NPCs shows as unknown after a restart until you switch it.*
+
+### On a Dune Docker server
+
+On a self-hosted Dune Docker server with BattlEye off, the panel opens with **Request admin** at the top. Once the server's owner has added you to its admin list in the Dune Docker Console, the panel's commands are sent to the server, which decides whether each one runs; the switches show what Dune Pulse last sent, not what the server has. It never works on official servers.
+
+*Only Fly, with up and down, has been tried on a server.*
+
 ## Inventory
 
 A read-only view of your backpack, worn gear, loadout, unique schematics, each base's storage and your vehicles' holds, as the game last saved them. Hover an item for its details.
 
 ## Live tools
 
-The live tools use **Live Link**, a small part of Dune Pulse signed by FerreTech Interactive LLC, that Dune Pulse loads into the game for **Teleport / Travel** in the game, **Give in game**, journeys in game, **Map reveal** and the in-game parts of **Vehicles**.
+The live tools use **Live Link**, a small part of Dune Pulse signed by FerreTech Interactive LLC, that Dune Pulse loads into the game for **Teleport / Travel** in the game, **Give in game**, journeys in game, **Map reveal**, the in-game parts of **Vehicles**, and the **Admin panel**.
 
 - **Installing:** tick **Also install the live tools (Live teleport)** in setup. To add them later, open **Windows Settings › Apps › Dune Pulse › Modify** and tick it there.
-- **When they work:** only in a single-player world, with BattlEye off. On the Game Pass version, start the game with **Start without BattlEye** on the dashboard. Dune Pulse checks BattlEye isn't running before loading Live Link, and Live Link refuses to run if BattlEye is there.
+- **When they work:** only in a single-player world, with BattlEye off (the Admin panel can also work on a [Dune Docker server](#on-a-dune-docker-server)). On the Game Pass version, start the game with **Start without BattlEye** on the dashboard. Dune Pulse checks BattlEye isn't running before loading Live Link, and Live Link refuses to run if BattlEye is there.
 - **No button needed:** Dune Pulse loads Live Link by itself when you're eligible, and unloads it when you leave the world or close Dune Pulse.
 - **The LIVE LINK light** in the footer: grey when off, amber while loading, green when loaded, red when it gave up (click it to try again).
 
@@ -160,4 +173,4 @@ The Steam PTC save is **read only** in Dune Pulse: you can view it (inventory, e
 
 ## Not yet tried in game
 
-These are built and checked, but haven't been tried for real yet: save teleport, land claim, most items and augments in Give items, vehicle kits and spawning from Dune Pulse, clearing chosen areas with Map reveal, placing an imported blueprint, live journeys from the page, most travel destinations, two copies of the game at once, and save edits and live tools on game version 1.6.0. Game Pass save edits have been tried with one teleport on one PC. Keep a backup and please report anything that looks wrong.
+These are built and checked, but haven't been tried for real yet: save teleport, land claim, most items and augments in Give items, vehicle kits and spawning from Dune Pulse, clearing chosen areas with Map reveal, placing an imported blueprint, live journeys from the page, most travel destinations, two copies of the game at once, save edits and live tools on game version 1.6.0, most of the Admin panel, and changing keys. Game Pass save edits have been tried with one teleport on one PC. Keep a backup and please report anything that looks wrong.

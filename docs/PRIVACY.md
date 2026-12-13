@@ -19,7 +19,7 @@ Only what its pages and the overlay show, and only about **you**, unless noted:
 ## What it never does
 
 - Show or store **other players'** names, positions, health or equipment. Other bases are kept as locations only, and the Landsraad's top guilds by name. The background service filters this out before the app sees anything.
-- **Change the game online.** With BattlEye running it only reads. The exceptions are the [single-player tools](SINGLE-PLAYER-TOOLS.md), in single player only, and [voice chat](VOICE-CHAT.md), only when you start it for a self-hosted server.
+- **Change the game online.** With BattlEye running it only reads. The exceptions are the [single-player tools](SINGLE-PLAYER-TOOLS.md), in single player only, [voice chat](VOICE-CHAT.md), only when you start it for a self-hosted server, and the [Admin panel](SINGLE-PLAYER-TOOLS.md#admin-panel) on a self-hosted Dune Docker server, only with BattlEye off and after its owner has made you an admin.
 - Send keyboard or mouse input, or play for you.
 - Read your **accounts**, passwords, chat or Steam login, or ask you to sign in to anything.
 - **Upload** anything about you. There's no telemetry or analytics, and the crash log stays on your PC.
@@ -67,7 +67,7 @@ A driver runs with the most privileges on a PC, so it's the most tightly control
 - **Gentle.** Reading is limited and spread out so it doesn't affect the game's performance.
 - **Updates are checked.** The app accepts a download only if it matches the release list's fingerprint and size and is newer than what you have, and setup only installs a file signed by FerreTech Interactive LLC.
 
-The optional **Live Link** is signed by FerreTech Interactive LLC too. Setup checks its fingerprint and signer and installs it where only administrators can change it. Dune Pulse loads it only in single player with BattlEye off.
+The optional **Live Link** is signed by FerreTech Interactive LLC too. Setup checks its fingerprint and signer and installs it where only administrators can change it. Dune Pulse loads it only in single player with BattlEye off, or on a self-hosted server with BattlEye off after you press **Request admin**. Request admin and each command you send go to that server over the game's own connection, so its owner can see them.
 
 **What this doesn't cover.** These checks prove which Dune Pulse programs are running. They don't make a PC that's already compromised safe.
 

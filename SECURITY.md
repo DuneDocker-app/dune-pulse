@@ -25,6 +25,7 @@ Please **don't** include private keys, certificates, passwords or tokens, even o
 - The **signed approval list** (caller policy): forging, replaying or bypassing it.
 - The **background service and the app**: anything that lets another user or program get at the data, or run code with the service's rights.
 - **Setup and updates**: anything that gets an unsigned or unofficial file installed, or changes the PC in ways setup doesn't describe.
+- **Live Link** (the optional part loaded into the game, in single player and in the Admin panel's server mode) and the **voice client**: anything that loads them where they shouldn't run, or lets another program use them.
 - **Privacy**: anything that shows, stores or sends information about other players, or sends anything about you.
 
 ## Known limits
@@ -36,7 +37,7 @@ These are documented design limits, not new findings. Report them only if you've
 
 ## Testing
 
-Test only on machines you own or are allowed to test. Don't test against other players, game servers, or FerreTech's download host.
+Test only on machines you own or are allowed to test. Don't test against other players, game servers (including Dune Docker servers you don't own), or FerreTech's download host.
 
 ## After a report
 

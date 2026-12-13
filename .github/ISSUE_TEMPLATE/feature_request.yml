@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Dune Pulse has deliberate limits: it only **reads** the game, only about **you**, and keeps everything on your PC. It won't show other players, change the game, send input or automate play. An in-game overlay is already planned.
+        Dune Pulse has deliberate limits. Online with BattlEye on, it only **reads** the game, only about **you**, and keeps everything on your PC. Its optional tools change things only in single player, or on a Dune Docker server you're an admin of, with BattlEye off. It won't show other players, send input or automate play.
   - type: dropdown
     id: area
     attributes:
@@ -18,6 +18,10 @@ body:
         - Progression
         - Overlay
         - Bases
+        - Blueprints
+        - Single-player tools
+        - Live tools / Admin panel
+        - Voice chat
         - Installing and updates
         - Something else
     validations:
@@ -41,4 +45,4 @@ body:
       label: Fit
       options:
         - label: It only needs information about my own character, vehicle, bases or world.
-        - label: It doesn't need Dune Pulse to change the game or act for me.
+        - label: It doesn't need Dune Pulse to act for me or play for me.
