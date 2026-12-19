@@ -4,7 +4,7 @@ Guides for players. Dune Pulse is in development builds for now, with no public 
 
 | Guide | What's in it |
 | --- | --- |
-| [Getting started](GETTING-STARTED.md) | Installing, checking the download, connecting to the game, characters, updates and removing it |
+| [Getting started](GETTING-STARTED.md) | Installing, checking the download, signing in, connecting to the game, characters, updates and removing it |
 | [Dashboard and overlay](DASHBOARD-AND-OVERLAY.md) | The dashboard's cards, base power-down warnings, and the in-game overlay: widgets, shortcuts and keys, and arranging them |
 | [Map and progression](MAP-AND-PROGRESSION.md) | The map tabs and their key, other bases, and skills, research, achievements, dungeons, the Codex and the Landsraad |
 | [Single-player tools](SINGLE-PLAYER-TOOLS.md) | Save backups and restore, save edits and queued edits, teleport and travel, give items, vehicles, map reveal, the Admin panel, and the optional live tools |

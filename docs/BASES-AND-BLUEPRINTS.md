@@ -40,9 +40,9 @@ Pick one and choose a view:
 
 ### The 3D view
 
-The 3D view uses Blueprint Studio's renderer. It's off until you choose **Turn on the 3D view**, because it downloads each piece's model from `blueprints.dunedocker.app`. Those requests tell the site which pieces the base uses; nothing about you, your save or your files is sent. Models are kept on your PC once downloaded. **⋯ › Turn off the 3D view** turns it off again.
+The 3D view draws a base as Blueprint Studio does, with Studio's models. It's off until you choose **Turn on the 3D view**, because it downloads each piece's model from `blueprints.dunedocker.app`. Those requests tell the site which pieces the base uses; nothing about you, your save or your files is sent. Models are kept on your PC once downloaded. **⋯ › Turn off the 3D view** turns it off again. The 3D view and the community library need a confirmed Dune Docker membership ([sign in](GETTING-STARTED.md#sign-in)), so they close while Dune Pulse is locked or in limited use.
 
-- It needs Microsoft Edge WebView2 Runtime. Dune Pulse links to it if it's missing.
+- It draws with your graphics card (Direct3D 11). On a PC without a usable one it falls back to Windows' software drawing, which works but turns large bases slowly.
 - Very large bases show only partly in 3D, and can use a lot of memory; the plan always shows all of it.
 - If it shows blank, use **⋯ › Reload the 3D view**.
 

@@ -11,7 +11,7 @@ The **MAP** page has a tab for each map: **HAGGA BASIN**, **ARRAKEEN** (upper an
 - **Every map:** the game's own places, the bases you've seen, and you.
 - **Hagga Basin:** shipwrecks and trade posts are drawn on the map.
 - **Hagga Basin in single player,** from your save: your bases and vehicles, the map's markers (places you haven't discovered are grey), spice and flour sand fields, zones and hazards (quicksand, drumsand, radiation), and where you were when the game last saved.
-- **Deep Desert:** its sectors as a grid, A to I south to north and 1 to 9 west to east, with yours filled in. There's no map art for it yet.
+- **Deep Desert:** its sectors as a grid, A to I south to north and 1 to 9 west to east, with yours filled in, over its sand and rock drawn from Dune Docker's terrain, with rock outlines you can turn off. **LAYOUT** starts on **Auto**, which uses the layout the game last loaded; you can also pick one. The terrain files download the first time you open it, and need a confirmed Dune Docker membership ([sign in](GETTING-STARTED.md#sign-in)).
 
 ### The key
 

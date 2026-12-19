@@ -32,6 +32,19 @@ What to do when Dune Pulse doesn't show what you expect, and how to send a usefu
 | Update says **CLOSE THE GAME TO UPDATE** | Close Dune: Awakening, then choose **Update now** again |
 | **UPDATE FAILED** | Choose the red pill: it says what setup reported and what to do. Nothing was changed |
 
+## Sign-in
+
+| You see | What to do |
+| --- | --- |
+| **Sign in to use Dune Pulse** | Choose **Sign in with Dune Docker** and follow [Sign in](GETTING-STARTED.md#sign-in). It shows on first use, after signing out, and when a sign-in reaches its 7 days |
+| Your Discord account **isn't a member** of the Dune Docker server | Choose **Join the Dune Docker Discord** and join, then **I've joined, pair again** |
+| Your Discord account **hasn't finished its rules screening** | Finish the server's rules screening in Discord, then **I've finished the rules, pair again** |
+| The code expired before you approved it | Choose **Sign in with Dune Docker** again for a new code |
+| Dune Pulse **couldn't start connecting this PC to dunedocker.app** | Check your internet connection, then try again |
+| Dune Pulse stays locked and says it couldn't check | Usually your connection, or dunedocker.app asked it to wait. It tries again by itself; **Settings › ACCOUNT › Check now** tries sooner |
+| **LIMITED** at the top | Discord can't confirm memberships right now. The local parts keep working for the time shown; voice, the Deep Desert map files, the 3D view, the library and development-build updates come back with Discord. **Retry now** checks again |
+| Development builds aren't offered any more | They need the **QA Tester** role on the Dune Docker Discord server. Without it, Dune Pulse offers public releases only |
+
 ## FAQ
 
 **Will Dune Pulse get me banned?**
@@ -41,7 +54,10 @@ Online, with BattlEye running, Dune Pulse only reads and doesn't change the game
 Reading is limited and spread out so it doesn't affect the game's performance. If you notice a difference, report it with diagnostics.
 
 **Does it upload anything about me?**
-No. There's no telemetry or analytics. See [Privacy and how it works](PRIVACY.md).
+No. There's no telemetry or analytics. The one thing it sends about you is your Dune Docker sign-in, to dunedocker.app, to confirm your membership. See [Privacy and how it works](PRIVACY.md).
+
+**Why do I need to sign in?**
+Dune Pulse is made for the Dune Docker community. The sign-in confirms you're a member of its Discord server. Dune Pulse never sees your Discord password, and nothing about your game, characters or saves goes with it.
 
 **Why is a page empty in multiplayer?**
 Research, dungeons, the Codex and most of the Landsraad come from your single-player save, so they show only for single-player characters. Skills, achievements and the Landsraad's top contributors work in multiplayer too.
