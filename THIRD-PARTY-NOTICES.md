@@ -10,9 +10,9 @@ The Windows bindings built into the app for the Blueprints 3D view (`Microsoft.W
 
 ## Blueprint Studio renderer (TOOLS › Blueprints, 3D view)
 
-The 3D view shows bases with Blueprint Studio's renderer and page script, as built for the Dune Docker Blueprint Installer (`src/DunePulse/Assets/BlueprintViewer/studio-viewer.js`, unchanged but for one line added at the end that hands Dune Pulse's page the renderer, its storey lookup cached for Dune Pulse's read-only view so that large bases load faster, and its walk mode turned on for that view; where it came from is in the README beside it). Blueprint Studio and the installer are part of the Dune Docker project, by Red-Blink, the same project as Dune Pulse; their use here was agreed on 2026-11-25. The renderer downloads each piece's model from blueprints.dunedocker.app only after you turn the 3D view on.
+Until December 2026 the 3D view showed bases with Blueprint Studio's renderer and page script (kept in the repository as the reference for the native view and its piece catalogue; it is no longer built into Dune Pulse), as built for the Dune Docker Blueprint Installer (`src/DunePulse/Assets/BlueprintViewer/studio-viewer.js`, unchanged but for one line added at the end that hands Dune Pulse's page the renderer, its storey lookup cached for Dune Pulse's read-only view so that large bases load faster, and its walk mode turned on for that view; where it came from is in the README beside it). Blueprint Studio and the installer are part of the Dune Docker project, by Red-Blink, the same project as Dune Pulse; their use here was agreed on 2026-11-25. The renderer downloads each piece's model from blueprints.dunedocker.app only after you turn the 3D view on.
 
-It includes three.js, whose notice is kept inline in that file:
+It includes three.js, whose notice is kept inline in that file. The native 3D view (`src/Pulse.Blueprint3D`) ports parts of three.js r185 to draw bases the same way: the standard material's lighting, shadow filtering, AgX tone mapping and fog shader code (`Blueprint.hlsl`), its precomputed environment lookup table (`DfgLut.cs`), and the geometry of its plane and sphere shapes. The same notice covers them:
 
 ```
 The MIT License
@@ -40,38 +40,6 @@ THE SOFTWARE.
 
 ## Draco 3D decoder (TOOLS › Blueprints, 3D view)
 
-`draco_wasm_wrapper.js` and `draco_decoder.wasm` unpack the compressed piece models. Draco is Copyright 2017 The Draco Authors (Google), under the Apache License, Version 2.0 ([google/draco LICENSE](https://github.com/google/draco/blob/main/LICENSE)). The files are included unchanged.
+`draco_wasm_wrapper.js` and `draco_decoder.wasm` unpack the compressed piece models. Draco is Copyright 2017 The Draco Authors (Google), under the Apache License, Version 2.0 ([google/draco LICENSE](https://github.com/google/draco/blob/main/LICENSE)). The files are kept unchanged in the repository as the reference for the port below; since December 2026 they are not built into Dune Pulse.
 
-## Microsoft Edge WebView2 SDK (TOOLS › Blueprints, 3D view)
-
-The 3D view runs in Microsoft Edge WebView2. Dune Pulse includes the WebView2 SDK's libraries and its `WebView2Loader.dll`, unchanged; the WebView2 Runtime itself is Windows' own and is not included.
-
-```
-Copyright (C) Microsoft Corporation. All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
-
-   * Redistributions of source code must retain the above copyright
-notice, this list of conditions and the following disclaimer.
-   * Redistributions in binary form must reproduce the above
-copyright notice, this list of conditions and the following disclaimer
-in the documentation and/or other materials provided with the
-distribution.
-   * The name of Microsoft Corporation, or the names of its contributors
-may not be used to endorse or promote products derived from this
-software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-```
+`src/Pulse.Blueprint3D/Draco/DracoDecoder.cs` is a C# port of Draco's mesh decoder, written from its published bitstream specification and the behaviour of its reference decoder, for drawing the models without a browser. It is under the same Apache License, Version 2.0, and its header says how it differs from Draco's C++ decoder.
