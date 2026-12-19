@@ -7,6 +7,7 @@ How to install Dune Pulse, connect it to the game, keep it up to date and remove
 ## Before you install
 
 - **Windows 11, 64-bit.**
+- **Membership of the [Dune Docker Discord](https://discord.gg/duneawakeningdocker).** Dune Pulse is for its members. You [sign in](#sign-in) once on each PC after installing.
 - **Administrator approval once,** while installing. Dune Pulse itself runs as you, without administrator rights.
 - **Close Dune: Awakening.** Setup won't install or update while the game is running, because it restarts Dune Pulse's driver.
 - **Microsoft .NET Desktop Runtime 10.** You don't need to get it first: if it's missing, setup offers to download it from Microsoft (about 60 MB) and install it.
@@ -33,6 +34,20 @@ Get-AuthenticodeSignature .\DunePulseSetup-<version>.exe | Format-List Status, S
 6. Choose **Install**. When it says **Dune Pulse is ready**, leave **Open Dune Pulse now** ticked and choose **Finish**.
 
 Setup installs the app, a background service that reads the game and a small read-only driver. If anything fails, it puts everything back as it was, and **Open setup log** shows what happened.
+
+## Sign in
+
+Dune Pulse is for members of the Dune Docker Discord server. Each time it starts, it stays locked until dunedocker.app confirms your membership. Once you're signed in, that takes a moment and needs nothing from you.
+
+1. Choose **Sign in with Dune Docker**. Not a member yet? Choose **Join the Dune Docker Discord** first, and finish the server's rules screening.
+2. dunedocker.app opens in your browser. Sign in there with Discord if asked, enter the code Dune Pulse shows, and choose **Authorize Dune Pulse**. The code lasts a few minutes. Dune Pulse never sees your Discord password.
+3. Dune Pulse unlocks by itself.
+
+A sign-in lasts up to 7 days; then you sign in again with a new code. **Settings › ACCOUNT** shows when it ends and when your membership was last confirmed, with **Check now** and **Sign out**. Signing out on the website ends it too.
+
+**While it's locked,** a cover sits over Dune Pulse's pages. Updates, Settings and About still work, and your settings, logs and saved files are never touched.
+
+**If Discord is down,** dunedocker.app can't confirm memberships, and Dune Pulse can keep working in limited use for up to 4 hours. A **LIMITED** badge at the top counts down. The dashboard, the map, the overlay and the single-player tools work; voice chat, the Deep Desert map files, the 3D view, the community library and development-build updates wait until your membership is confirmed again. Limited use follows only a sign-in that already worked: a new sign-in waits for Discord.
 
 ## First run
 
@@ -88,7 +103,7 @@ After an update, **What's new** shows the changes. You can open it any time from
 
 In **Settings › Updates**:
 
-- **Release types:** normal releases, release candidates, betas or development builds. Each choice also gets the more stable ones. Development builds are untested work in progress, for testers.
+- **Release types:** normal releases, release candidates, betas or development builds. Each choice also gets the more stable ones. Development builds are untested work in progress, for testers, and need the **QA Tester** role on the Dune Docker Discord server.
 - **Automatic check:** off, every hour, every 6 hours, once a day or once a week.
 
 If an update fails, the pill turns red (**UPDATE FAILED**). Choose it for what setup said and what to do. A failed update puts everything back as it was.

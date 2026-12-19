@@ -10,6 +10,7 @@ Voice chat is in Dune Pulse's **development builds**, which have no public downl
 
 - The **Steam** version of Dune: Awakening. The Microsoft Store and Game Pass versions don't work.
 - A self-hosted server whose owner runs a **voice relay** ([dune-voice-relay](https://github.com/DuneDocker-app/dune-voice-relay)). Without one there is simply no voice. In a future version, [Dune Docker](https://dunedocker.app/) servers will have it built in.
+- A confirmed Dune Docker membership ([sign in](GETTING-STARTED.md#sign-in)). The voice client is a members-only download, and voice is off while Dune Pulse is locked or in limited use.
 - Other players who use voice chat too, through Dune Pulse or the [GME Voice Shim](https://github.com/DuneDocker-app/gme-voice-shim) by hand.
 
 ## Play with voice
@@ -77,7 +78,7 @@ Dune Pulse installs only a voice client whose fingerprint is in a list signed fo
 ## Privacy
 
 - Your microphone is sent **only while you hold V**, encrypted, to the voice relay of the server you joined. Windows may show the microphone as in use the whole time.
-- Dune Pulse itself never handles your voice and uploads nothing. The download from `cdn.ferretech.org` carries no account, character or server details.
+- Dune Pulse itself never handles your voice and uploads nothing. The voice client is a members-only download from Dune Docker's CDN: it carries your Dune Docker sign-in, and no character or server details ([privacy](PRIVACY.md#what-it-downloads)).
 - The voice client remembers each relay it meets and refuses one that changed, so another machine can't quietly take its place.
 
 ## Turning it off

@@ -11,6 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2011%20x64-0078D4" alt="Platform: Windows 11 x64">
+  <a href="#requirements"><img src="https://img.shields.io/badge/Requires-Dune%20Docker%20Discord-5865F2" alt="Requires: Dune Docker Discord"></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/Requires-.NET%20Desktop%20Runtime%2010-512BD4" alt="Requires: .NET Desktop Runtime 10"></a>
   <img src="https://img.shields.io/badge/Driver-Attestation--signed-2EA043" alt="Driver: attestation-signed">
   <img src="https://img.shields.io/badge/HVCI-Compatible-2EA043" alt="HVCI: compatible">
@@ -20,7 +21,7 @@
 
 ---
 
-Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game, and in single player from your save, on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input and uploads nothing about you. In single player, its optional tools can edit your save, after backing it up, and load Live Link, a small signed part of it, into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session, and sends your microphone to the server's voice relay while you hold V.
+Dune Pulse shows your expedition at a glance while you play: your vitals, the vehicle you're in, your bases and their power, the Coriolis storm, and what you last did with each character. An optional overlay can show them over the game. It reads values from the running game, and in single player from your save, on your own PC. Online, with BattlEye running, it only reads and doesn't change the game. It sends no input, and the only thing it sends about you is your Dune Docker sign-in, to confirm you're a member. In single player, its optional tools can edit your save, after backing it up, and load Live Link, a small signed part of it, into the game with BattlEye off ([single-player tools](#single-player-tools)). On self-hosted servers, its optional [voice chat](#voice-chat) replaces one game file for a play session, and sends your microphone to the server's voice relay while you hold V.
 
 ## What it does
 
@@ -75,6 +76,7 @@ Don't run a Dune Pulse setup from anywhere else, and don't run one whose signatu
 
 ## Requirements
 
+- **Membership of the [Dune Docker Discord](https://discord.gg/duneawakeningdocker).** Dune Pulse is for its members. You sign in once on each PC through dunedocker.app in your browser.
 - Windows 11, 64-bit (x64).
 - Administrator approval once, while installing. Dune Pulse itself runs as you, without administrator rights.
 - Microsoft's .NET Desktop Runtime 10. You don't need to install it first: if it's missing, setup offers to download it from Microsoft and installs it for you.
@@ -83,8 +85,9 @@ Don't run a Dune Pulse setup from anywhere else, and don't run one whose signatu
 ## Install, use and remove
 
 1. Run the setup and approve the administrator prompt.
-2. Start **Dune Pulse**. It connects to the game by itself when Dune: Awakening is running, and reconnects after a drop.
-3. To remove it: **Settings → Apps → Dune Pulse → Uninstall**. This removes the app, its background service, the driver, the renewal task and its files. You can keep or delete your settings and remembered characters.
+2. **Sign in.** Start **Dune Pulse** and choose **Sign in with Dune Docker**. dunedocker.app opens in your browser: sign in with Discord there, enter the short code Dune Pulse shows and choose **Authorize Dune Pulse**. Dune Pulse never sees your Discord password. A sign-in lasts up to 7 days, then you sign in again with a new code; **Settings › ACCOUNT** shows it and signs out. If Discord itself is down, Dune Pulse keeps working locally for up to 4 hours (the dashboard, the map, the overlay and the single-player tools); voice chat, the Deep Desert map files, development builds, the 3D view and the community library wait until your membership is confirmed again. Step by step: [Sign in](docs/GETTING-STARTED.md#sign-in).
+3. Dune Pulse connects to the game by itself when Dune: Awakening is running, and reconnects after a drop.
+4. To remove it: **Settings → Apps → Dune Pulse → Uninstall**. This removes the app, its background service, the driver, the renewal task and its files. You can keep or delete your settings and remembered characters.
 
 Dune Pulse checks for new versions shortly after it starts and then daily. You can change how often, or turn it off, in **Settings**.
 
@@ -111,11 +114,11 @@ Dune Pulse checks for new versions shortly after it starts and then daily. You c
 - **changes the game online**: with BattlEye running it only reads. The exceptions are the [single-player tools](#single-player-tools), only in single player, [voice chat](#voice-chat), only when you start it for a self-hosted server without BattlEye, and the Admin panel on a self-hosted Dune Docker server with BattlEye off, only after its owner has made you an admin;
 - sends keyboard or mouse input, or plays for you;
 - reads your **accounts**, passwords, chat or Steam login;
-- **uploads** anything about you: there's no telemetry or analytics. The 3D view asks for the models a base uses, and the community library sends your search. The voice client sends your microphone to the server's voice relay, only while you hold V in a voice session.
+- **uploads** anything about your game, characters, saves or PC: there's no telemetry or analytics. dunedocker.app sees which Discord account signed in, and Dune Pulse asks it every few minutes while open whether that account is still a member. The 3D view asks for the models a base uses, and the community library sends your search. The voice client sends your microphone to the server's voice relay, only while you hold V in a voice session.
 
 **What stays on your PC:** your settings, the overlay's layout and, unless you turn it off in **Settings › GENERAL › Characters**, a memory of your characters (level, world, last place, bases, other bases seen, skills, Landsraad contributors and recent sessions) in `%LOCALAPPDATA%\DunePulse`. Setup logs are in `%ProgramData%\DunePulse\Setup`.
 
-**What it downloads:** update checks and the signed list of approved Dune Pulse builds from `cdn.ferretech.org`, the voice client, only when you press **Play with voice** and confirm, 3D models and the community library's bases and pictures from `blueprints.dunedocker.app`, only once you turn the 3D view on or open the library, and, only if you agree while installing, Microsoft's .NET runtime from Microsoft. None of these carries your account, character, server or PC details.
+**What it downloads:** update checks and the signed list of approved Dune Pulse builds from `cdn.dunedocker.app`, with nothing about you. The voice client (only when you press **Play with voice** and confirm), the Deep Desert map files and development builds come from `cdn.dunedocker.app` too, and 3D models from `blueprints.dunedocker.app` (only once you turn the 3D view on): these are members-only and carry your Dune Pulse sign-in, so Dune Docker knows which member fetched them. The community library's bases and pictures come from `blueprints.dunedocker.app` while you browse it, and, only if you agree while installing, Microsoft's .NET runtime from Microsoft. None of these carries your character, server or PC details. More: [privacy](docs/PRIVACY.md).
 
 **How it's protected:** a small Microsoft-signed driver copies values out of the game for Dune Pulse's background service, and serves nothing else. It accepts only Dune Pulse's own signed programs, listed by exact file fingerprint in a list signed by FerreTech that expires every 30 days. The service talks only to the Windows user who installed Dune Pulse, reads only the Dune: Awakening process in your own session, and only for game versions it recognizes. The optional Live Link, the part of the live tools that loads into the game, is signed by FerreTech Interactive LLC; setup checks its fingerprint and signer like the programs and installs it in a folder only administrators can change, and Dune Pulse checks that BattlEye isn't running before loading it.
 

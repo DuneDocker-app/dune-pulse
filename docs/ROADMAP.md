@@ -8,8 +8,9 @@ Dune Pulse is an unofficial community tool. It isn't affiliated with or endorsed
 
 In the development builds, on the way to the first public beta:
 
+- **Dune Docker sign-in.** Dune Pulse is for members of the Dune Docker Discord server: you sign in once on each PC through dunedocker.app.
 - **Dashboard and overlay.** Health, water, stamina and energy, heat and cold, radiation, vehicle condition, your base's power and the storm timers, on the dashboard and as an overlay you arrange over the game, with bars or ring gauges and a minimap.
-- **Maps.** Hagga Basin, Arrakeen, Harko Village, Polar Sink and the Deep Desert's sectors, opening on the map your character is on.
+- **Maps.** Hagga Basin, Arrakeen, Harko Village, Polar Sink and the Deep Desert's sectors over its terrain, opening on the map your character is on.
 - **Progression.** Skill trees, research, journeys, the Codex, dungeons, the Landsraad and your Steam achievements, laid out like the game's own screens.
 - **Characters and sessions.** Every page follows the character you choose, with your play time and session history kept on your PC.
 - **Bases.** Base power-down alerts, and base export as a backup or a blueprint.

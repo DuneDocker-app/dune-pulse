@@ -115,3 +115,4 @@ The maps need Microsoft's free **WebP Image Extension**; Dune Pulse tells you if
 - The graphics-card minimap (now the default) and its sandstorm haven't been tried in game yet.
 - The overlay may pause for about half a second the first time it appears in a session.
 - While any Admin panel switch is on, an **ADMIN** badge on the overlay lists them.
+- The overlay keeps working while Dune Pulse is in limited use, and closes while it's locked ([sign in](GETTING-STARTED.md#sign-in)).
