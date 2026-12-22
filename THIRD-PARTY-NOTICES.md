@@ -43,3 +43,17 @@ THE SOFTWARE.
 `draco_wasm_wrapper.js` and `draco_decoder.wasm` unpack the compressed piece models. Draco is Copyright 2017 The Draco Authors (Google), under the Apache License, Version 2.0 ([google/draco LICENSE](https://github.com/google/draco/blob/main/LICENSE)). The files are kept unchanged in the repository as the reference for the port below; since December 2026 they are not built into Dune Pulse.
 
 `src/Pulse.Blueprint3D/Draco/DracoDecoder.cs` is a C# port of Draco's mesh decoder, written from its published bitstream specification and the behaviour of its reference decoder, for drawing the models without a browser. It is under the same Apache License, Version 2.0, and its header says how it differs from Draco's C++ decoder.
+
+## meshoptimizer decoders (TOOLS › Blueprints, 3D view)
+
+`src/Pulse.Blueprint3D/Meshopt/MeshoptDecoder.cs` is a C# port of the vertex, index and filter decoders of meshoptimizer 1.3, for models compressed with EXT_meshopt_compression or KHR_meshopt_compression. `tests/Pulse.Checks/Meshopt/vectors.bin` holds test data made with meshoptimizer's encoders. meshoptimizer is under the MIT License:
+
+> MIT License
+>
+> Copyright (c) 2016-2026 Arseny Kapoulkine
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
