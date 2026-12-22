@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/dune-docker-logo.png" alt="Dune Docker logo" width="112">
+  <img src="assets/dune-pulse-banner.webp" alt="Dune Pulse, DuneDocker.app" width="800">
 </p>
-
-<h1 align="center">Dune Pulse</h1>
 
 <p align="center">
   A local telemetry companion for <em>Dune: Awakening</em>: read-only with BattlEye on, with optional single-player tools and voice chat for self-hosted servers.<br>
