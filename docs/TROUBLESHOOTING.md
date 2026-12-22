@@ -48,7 +48,7 @@ What to do when Dune Pulse doesn't show what you expect, and how to send a usefu
 ## FAQ
 
 **Will Dune Pulse get me banned?**
-Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. It sends no keyboard or mouse input. The single-player tools that change things only work in single player, and the live tools only with BattlEye off. The Admin panel on a server works only on a self-hosted Dune Docker server with BattlEye off; never use it on official servers. Dune Pulse is an unofficial community tool: neither Funcom nor BattlEye has an official position on it, so use it at your own discretion.
+Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. It sends no keyboard or mouse input. The single-player tools that change things only work in single player, and the live tools only with BattlEye off. The Admin panel on a server works only on a self-hosted Dune Docker server with BattlEye off, where the owner has made you an admin; it doesn't work on official servers. Dune Pulse is an unofficial community tool: neither Funcom nor BattlEye has an official position on it, so use it at your own discretion.
 
 **Does it slow the game down?**
 Reading is limited and spread out so it doesn't affect the game's performance. If you notice a difference, report it with diagnostics.
