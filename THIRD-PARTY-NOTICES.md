@@ -263,3 +263,9 @@ The 3D view's model decoders include a C# port of the vertex, index and filter d
 > The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Basis Universal texture decoder (TOOLS › Blueprints, 3D view)
+
+The 3D view's model decoders include a C# port of the parts of Basis Universal's transcoder that read KTX2 textures (UASTC and ETC1S). It was changed from Basis Universal's C++ transcoder: rewritten in C#, limited to the formats those models use, and with parts of it replaced by tables.
+
+Basis Universal™ Supercompressed GPU Texture Compression Library is Copyright © 2016–2026 Binomial LLC ([BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)). All rights reserved except as granted under the Apache 2.0 license. "Basis Universal" is a trademark of Binomial LLC. Basis Universal and the port are under the Apache License, Version 2.0, whose text is under "Draco 3D decoder" above.
