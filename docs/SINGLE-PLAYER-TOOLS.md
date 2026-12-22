@@ -20,18 +20,20 @@ Each tool carries a tag. Hover it for what it means.
 | Tool | Tag | What it does |
 | --- | --- | --- |
 | **Backups** | SAVE | Copies of your save, and restoring one |
-| **Inventory** | READ | Your backpack, gear, base storage and vehicle holds, from your save |
-| **Base import / export** | READ · SAVE | Export a base, or add a blueprint to your save ([guide](BASES-AND-BLUEPRINTS.md)) |
+| **Inventory** | READ · SAVE | Your backpack, gear, base storage and vehicle holds, from your save; change or delete an item, empty a container, clear heat and cold |
+| **Base import / export** | READ · SAVE | Export a base, or add a blueprint or a base backup to your save ([guide](BASES-AND-BLUEPRINTS.md)) |
+| **Character** | SAVE | Add Solari, House credit, intel or XP, set skill points and skills, add specialization XP, and learn or reset research |
 | **Refill and repair** | SAVE | Repairs gear and vehicles, and tops up hydration, water containers, blood sacks, base water, generators and vehicle fuel, in one step |
 | **Journeys and contracts** | SAVE | Complete or reset a journey, a step or a contract, with the rewards the game gives |
 | **Teleport / Travel** | LIVE · SAVE | Move your character in the game, or in your save for the next time you load in |
 | **Map reveal** | LIVE · SAVE | Survey the whole map in game, or clear the fog of chosen areas in game or in your save |
-| **Land claim** | SAVE | Expand or shrink a base's claim |
+| **Land claim** | SAVE | Resize a base's claim, raise its height, repair it, clear its sand, or back it up and remove it |
 | **Give items** | LIVE · SAVE | Add items in the game while you play, or into your save |
 | **Vehicles** | LIVE · SAVE | Spawn a whole vehicle in game, or get every part a vehicle needs, in game or into your save |
 | **Admin** | LIVE | The [Admin panel](#admin-panel)'s switches: god mode, flight, no thirst, frozen time and more |
 | **Refill at launch** | SETTINGS | Choose Refill and repair's jobs, and whether it runs when Dune Pulse starts |
 | **Queued edits** | SAVE | Edits waiting for the game to reach the main menu |
+| **Save database** | SAVE | For advanced users: browse your save's tables, run a SELECT, export rows, or change them with SQL |
 
 Tiles marked **Coming later** aren't built yet.
 
@@ -74,7 +76,7 @@ Each edit, restore and refusal is also written to `Saves\write-log.jsonl`: when,
 
 ## Queued edits
 
-While you're in a world, **Refill and repair**, **Teleport** in your save, and **Land claim** offer **Queue for the menu** instead. A queued edit runs by itself, with a backup first, once you're at the main menu and the game has finished saving, or when the game closes.
+While you're in a world, **Refill and repair**, **Character**, **Inventory**, **Teleport** in your save, and **Land claim** can queue an edit for the menu instead. A queued edit runs by itself, with a backup first, once you're at the main menu and the game has finished saving, or when the game closes.
 
 - The TOOLS tab shows how many are waiting: **TOOLS · 2**.
 - **Queued edits** lists them, with **Cancel** for each and **Cancel all**.
@@ -92,6 +94,8 @@ Search for a journey, a step or a contract as the game names it, then **Complete
 
 - Completing something that unlocks a Steam achievement warns you first and asks you to confirm again.
 - If the game's data doesn't match your installed game, edits are locked, and **Report this…** lets you tell us. After a game update you can choose **Continue anyway…** to unlock them at your own risk, for that game version only; **Lock again** undoes it. If Dune Pulse couldn't check your game version at all, edits stay locked.
+- Some steps are done by the game itself, through a contract or a conversation. Before you complete a journey, Dune Pulse lists those steps: it can mark them done, but the game won't hand out their quest items, so later steps may not start.
+- With the live tools loaded, a step that waits for a contract offers **Start in game…**: the game hands you the contract and tracks it, as its giver would, and you play it from there. Some steps let you choose, such as a House. A contract you already have shows as active, and if the game won't hand one out, the page says why. No backup is made first. *Tried once in game, from a test tool rather than this page.*
 - With the live tools loaded, the buttons become **Complete in game…** and **Reset in game…**: journeys change in the game itself, without a backup, and a live reset doesn't take back rewards. Contracts still change in your save at the main menu.
 
 ## Teleport and travel
@@ -106,16 +110,40 @@ Search for a journey, a step or a contract as the game names it, then **Complete
 - **Return** goes back to where you were before the last teleport.
 - **Go to a point** lists dungeons, points of interest, ecolabs, story and seasonal places on each map. Its button says **Teleport**, **Travel** or **Travel, then teleport**. Travel to another map uses the game's own confirmation, like the ornithopter. Polar Sink is on the list with its arrival points, and so are The Facility, Ecolab 195 and Sandfly Fortress. Few destinations have been travelled to so far (Polar Sink only from The Facility, and not yet Ecolab 195 or Sandfly Fortress), so report any that fail.
 
+## Character
+
+The page shows your level, XP, skill points, intel, Solari, House credit and specialization levels from your save. Each button shows **What will change** first; **Write it to the save** writes it, with a backup first. Changes show the next time you load in.
+
+- **Currency:** add Solari to the wallet, Solari carried in the backpack (stacks of up to 50,000, then new stacks in free slots), House credit, or intel (up to 100,000).
+- **XP and level:** **Give XP…** raises your level with the skill points and intel the game gives for each level, up to level 200. **Reset level…** puts XP back to 0 and takes back only unspent skill points and intel; the report says how many stay because they're spent.
+- **Skills:** set the unspent skill points, set one skill to a level, or **Max…** or **Reset…** every skill of a school. Max leaves schools you haven't opened at a trainer closed. Reset keeps the trainer's keys and the starter ability the game gave your character. With **Pay for skills with unspent points** on, a change costs or gives back unspent points (never more than the points earned in total), and a change they can't cover is refused.
+- **Specialization:** add XP to a track, up to its last level, or reset a track's XP. Keystones aren't changed.
+- **Research:** the list holds what you could learn now: entries the game sells for intel that no unfinished journey step holds back. **Learn…** learns one, with the recipe or building set it gives; **Learn all…** learns every one of them. Sets of parts count as learned once all their parts are. Entries the game keeps locked, and those waiting for a journey step, are left alone (the report says how many). **Reset research…** puts your research back to a new character's four starting entries and takes out the recipes and building sets they gave; recipes from schematics and sets from elsewhere stay. Learning spends no intel and a reset gives none back. The result shows on **PROGRESSION › RESEARCH**.
+- **Faction:** choose Neutral, Atreides or Harkonnen. Your reputation isn't changed.
+- **Cosmetics:** the list holds the Atreides, Harkonnen and Smuggler sets, then every cosmetic you haven't unlocked. **Unlock…** unlocks the choice, as using its item in game would, without putting anything in your backpack; **Unlock all…** unlocks every cosmetic. Store and DLC cosmetics (marked in the list) are left out of a set and of Unlock all, because the game takes them back when it loads the save unless your account owns them; you can still unlock one by itself.
+- **Building sets:** the list holds the sets you haven't learned that research doesn't sell. **Learn…** learns one; **Learn all…** learns every one except store sets, which you can learn one at a time. Sets research sells are learned under **Research**, so their research entries are learned with them.
+
+*Not yet checked in game.* Check your character after you load in, and restore the backup if something is off.
+
 ## Land claim
 
-Choose a base. A grid shows its claim. **Expand one ring…** or **Shrink one ring…**, then **Change the claim**. Cells with building pieces are never removed, and a claim goes up to 5 rings around the Sub-Fief. The change shows the next time you load in. *Not yet checked in game.*
+Choose a base. A grid shows its claim. **Expand one ring…** or **Shrink one ring…**, then **Change the claim**. Cells with building pieces are never removed, and a claim goes up to 5 rings around the Sub-Fief. The change shows the next time you load in.
+
+For the same base:
+
+- **Raise height to N…** raises the claim's height by one level, up to 5. It is never lowered.
+- **Repair base…** brings the base's building pieces and placeables up to the best health seen on the same kind of piece in your bases. Nothing is lowered, and other bases aren't touched.
+- **Clear sand…** clears the sand on this base's pieces only.
+- **Back up and remove…** picks the base up into a base backup, as the game's own base backup tool does: the base leaves the world and you place it again in game with that tool. What is stored in its containers stays with the backup, and its map marker is removed. Type **REMOVE** to confirm. It can't be queued: leave the world first. Deep Desert bases are refused, since the game takes no backups there.
+
+Each shows what will change first. *Not yet checked in game.*
 
 ## Give items
 
 Type part of an item's name in **ITEM**, or click the box to browse; a category list narrows it. Then set the amount, quality and durability.
 
 - **Give in game** (live tools) adds it while you play; what doesn't fit drops at your feet.
-- **Add to save…** puts it in your backpack while the game is closed or at the menu.
+- **Add to save…** puts it in your backpack while the game is closed or at the menu, or, with the list beside it, in the cargo hold of one of your vehicles. It goes in the hold's lowest free slot, never past the hold's slots, and a vehicle with no storage part takes nothing.
 
 **Augments.** Weapons, armor, power packs, shields and Mk6 power units that take augments get an **AUGMENTS** section: up to 3 for weapons, 2 for armor and Mk6 power units, 1 for power packs and shields. Pick from the augments that fit the item, each with its quality (from its lowest grade to 5) and its roll, from **Best (100%)** to **Lowest (0%)**, or **Random** to let the game roll. Augments are fitted in game only, on one item at a time: set the amount to 1, and choose **No augment** to add the item to your save.
 
@@ -154,7 +182,28 @@ On a self-hosted Dune Docker server with BattlEye off, the panel opens with **Re
 
 ## Inventory
 
-A read-only view of your backpack, worn gear, loadout, unique schematics, each base's storage and your vehicles' holds, as the game last saved them. Hover an item for its details.
+A view of your backpack, worn gear, loadout, unique schematics, each base's storage and your vehicles' holds, as the game last saved them. Hover an item for its details.
+
+The **EDIT** section at the top changes your save. Each edit shows what will change first, and your save is backed up before it is written. Edits take effect the next time you load into the world.
+
+- **Change or delete an item:** click an item in the list, then change its stack, grade or durability and click **Change…**, or click **Delete…**. Deleting a tool or bag also deletes what is inside it.
+- **Empty:** choose your backpack, worn gear, loadout or one of your vehicles' cargo holds and click **Empty…**. Solari stay unless you tick **Solari too**. If the container has changed since the preview, nothing is removed.
+- **Clear heat and cold:** sets sunstroke, heat exhaustion, cold level and frostbite to nothing. Values your save doesn't have are left out.
+
+## Save database
+
+**TOOLS › Single-Player › Save database** shows what's inside your save file. It's for people who know SQL; the other tools are safer for everyday changes.
+
+- **Browse:** pick a table and page through its rows.
+- **Run SELECT:** type one SELECT query. It shows up to 1,000 rows.
+- **Export CSV…** or **Export JSON…** saves the rows shown to a file you choose.
+- **Write…** runs the INSERT, UPDATE, DELETE or REPLACE statements you typed as one edit. You see what would change first, then type **WRITE** to confirm. Your save is backed up first, and if any statement fails, nothing is written. It can't be queued.
+
+Reading never changes your save. The account table can't be opened, and changes to how the save is built are refused.
+
+> **A wrong value can stop the game loading your save.** Keep the backup until you've checked the change in game.
+
+*Not yet tried in the app or in game.*
 
 ## Live tools
 
@@ -173,4 +222,4 @@ The Steam PTC save is **read only** in Dune Pulse: you can view it (inventory, e
 
 ## Not yet tried in game
 
-These are built and checked, but haven't been tried for real yet: save teleport, land claim, most items and augments in Give items, vehicle kits and spawning from Dune Pulse, clearing chosen areas with Map reveal, placing an imported blueprint, live journeys from the page, most travel destinations, two copies of the game at once, save edits and live tools on game version 1.6.0, most of the Admin panel, and changing keys. Game Pass save edits have been tried with one teleport on one PC. Keep a backup and please report anything that looks wrong.
+These are built and checked, but haven't been tried for real yet: Character and Inventory edits, Save database, save teleport, land claim (repair, clear sand, height, and back up and remove included), vehicle cargo, most items and augments in Give items, vehicle kits and spawning from Dune Pulse, clearing chosen areas with Map reveal, placing an imported or removed base, live journeys and **Start in game…** from the page, most travel destinations, two copies of the game at once, save edits and live tools on game version 1.6.0, most of the Admin panel, and changing keys. Game Pass save edits have been tried with one teleport on one PC. Keep a backup and please report anything that looks wrong.

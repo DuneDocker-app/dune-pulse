@@ -13,9 +13,9 @@ In the development builds, on the way to the first public beta:
 - **Maps.** Hagga Basin, Arrakeen, Harko Village, Polar Sink and the Deep Desert's sectors over its terrain, opening on the map your character is on.
 - **Progression.** Skill trees, research, journeys, the Codex, dungeons, the Landsraad and your Steam achievements, laid out like the game's own screens.
 - **Characters and sessions.** Every page follows the character you choose, with your play time and session history kept on your PC.
-- **Bases.** Base power-down alerts, and base export as a backup or a blueprint.
+- **Bases.** Base power-down alerts, base export as a backup or a blueprint, and in single player, adding a base backup to your save (new, not yet tried in game).
 - **Blueprints.** Look inside blueprints and base backups in 3D or as a plan, browse the Dune Docker community library, and in single player add a blueprint to your save.
-- **Single-player save tools.** Backups and restore, inventory, refill and repair, journeys and contracts, give items and more, each previewed first and written only after the game has saved.
+- **Single-player save tools.** Backups and restore, refill and repair, journeys and contracts, give items, and edits to your character, inventory and bases (the newest not yet tried in game), each previewed first and written only after the game has saved.
 - **Live tools** in single player with BattlEye off: teleport and travel, give items with augments, vehicle kits and spawning a vehicle, journeys in game, Map reveal to survey a map or clear its fog, and an Admin panel over the game (F8 by default). Optional, through Live Link.
 - **Voice chat** for self-hosted servers that run a voice relay ([guide](VOICE-CHAT.md)).
 
@@ -24,7 +24,7 @@ The full list, with what's changed in each version, is in the release notes.
 ## Next
 
 - **The first public beta.** A public download, after the current development builds have been tried in game on the latest game update.
-- **Base backup import.** Restore a base backup into your single-player save, to complete the base export and blueprint import already there.
+- **Trying the newest save tools in game:** character, inventory and base edits, and base backup import.
 - **Base export on servers,** proven on large bases.
 - **Game Pass.** Dune Pulse shows the Game Pass single-player save, reads the game live for the dashboard and overlay, and its save tools work on the Game Pass save with the game closed. The live tools work when you start it with **Start without BattlEye**. These have been checked on one PC so far. Voice chat needs the Steam version.
 

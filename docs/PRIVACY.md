@@ -14,6 +14,8 @@ Only what its pages and the overlay show, and only about **you**, unless noted:
 - **Other bases near you:** only where each stands and when you saw it, never whose it is.
 - **The Landsraad's Top Contributors:** guild names and their influence, while the board is open in game, or from your save in single player.
 - **In single player, your save,** from your own Windows user's game folder, at the menu or with the game closed. Never the save's platform account identifiers.
+- **The game's window setting,** from its settings file, so Dune Pulse can warn you about exclusive fullscreen.
+- **The game's log,** for the session details above, whether BattlEye was off when it started, and the Deep Desert layout it last loaded. Server addresses in it are never kept.
 - **Steam's achievement files** for the game on this PC, while the Achievements tab is open. Your Steam account number only picks the file; it's never shown or kept.
 
 ## What it never does
@@ -28,7 +30,7 @@ Only what its pages and the overlay show, and only about **you**, unless noted:
 
 Dune Pulse is for members of the Dune Docker Discord server. It starts locked until dunedocker.app confirms your membership. You sign in once on dunedocker.app's own page in your browser, with Discord; Dune Pulse never sees your Discord password. It keeps only the sign-in it gets back, in Windows Credential Manager for your Windows user, for at most 7 days.
 
-While Dune Pulse runs, it asks dunedocker.app every few minutes whether that sign-in is still a member. The members-only downloads below carry the sign-in too. Nothing about your game, character, save or PC goes with them. Signing out in **Settings › ACCOUNT**, or on the website, ends it. Development builds also need the **QA Tester** role on the Discord server, which the same check reads.
+While Dune Pulse runs, it asks dunedocker.app every few minutes whether that sign-in is still a member. The members-only downloads below carry the sign-in too. Nothing about your game, character, save or PC goes with them. Signing out in **Settings › ACCOUNT**, or on the website, ends it. Uninstalling Dune Pulse removes it from this PC. Development builds also need the **QA Tester** role on the Discord server, which the same check reads.
 
 ## What stays on your PC
 
@@ -37,7 +39,7 @@ All in `%LOCALAPPDATA%\DunePulse`, for your Windows user only:
 - **`settings.json`:** your settings and choices, including the overlay's layout.
 - **`characters.json`:** what Dune Pulse remembers of each character (level, world, last place and vitals, last vehicle, bases, sessions). It's on by default; turning it off in **Settings › Characters** deletes it.
 - **`Saves\Backups`:** your single-player save backups, and a write log of each edit (no paths or account details).
-- **Logs** (among them crash.log, live.log, overlay.log, oice.log, and ccess.log for the sign-in, which never holds the sign-in itself). They leave your PC only if you share a diagnostics zip yourself, and that zip replaces names, addresses and account IDs first.
+- **Logs** (among them `crash.log`, `live.log`, `overlay.log`, `voice.log`, and `access.log` for the sign-in, which never holds the sign-in itself). They leave your PC only if you share a diagnostics zip yourself, and that zip replaces names, addresses and account IDs first.
 
 Setup and update logs are in `%ProgramData%\DunePulse\Setup`.
 

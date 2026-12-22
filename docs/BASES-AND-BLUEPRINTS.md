@@ -1,6 +1,6 @@
 # Bases and blueprints
 
-Export a base, look inside blueprints and base backups, browse the Dune Docker community library, and add a blueprint to your single-player save.
+Export a base, look inside blueprints and base backups, browse the Dune Docker community library, and add a blueprint or a base backup to your single-player save.
 
 ## Export a base
 
@@ -61,6 +61,16 @@ The 3D view draws a base as Blueprint Studio does, with Studio's models. It's of
 
 You can also choose **Add to save…** from a blueprint in the Blueprints viewer.
 
-*Placing an imported blueprint hasn't been tried in game yet.* Keep the backup, and please report how it goes.
+Placing an imported blueprint has worked in game. Older versions could leave some deployables, such as Fuel-Powered Generators, on their side: if yours are, import the blueprint again. Keep the backup, and please report anything that looks wrong.
 
-**Importing a whole base backup** into your save is coming later. It will replace what's there, so it will ask first and back up your save.
+## Add a base backup to your save
+
+The same **Import** takes a whole base backup: one made with **Export backup**, or a Dune Docker console download.
+
+1. Pick it from your Blueprints folder (marked "base backup"), or **Choose a file…**. Dune Pulse checks it with the Dune Docker console's own rules first.
+2. **Add to save…** shows what it adds: the whole base, with its storage and items, as a picked-up base. **Add it** writes it, with a backup first. It needs the game closed or at the main menu.
+3. Start the game and place it with the game's base backup tool, wherever you like. Nothing in the world changes until you do.
+
+Importing the same file twice gives you two backups. A base with a Solido or a sinkchart in a storage can't be imported yet. A server's tax invoices are left out, as a single-player save has no taxes.
+
+*Placing an imported base hasn't been tried in game yet.* Keep the backup, and please report how it goes.

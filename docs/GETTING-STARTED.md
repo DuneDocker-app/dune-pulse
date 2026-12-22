@@ -87,7 +87,7 @@ The footer's lights show the background service (**BRIDGE**), the driver (**DRIV
 
 ## Characters
 
-Dune Pulse remembers each of your characters on this PC: level, world, last place, bases, skills and recent sessions. With the game closed, the dashboard's **LAST PLAYED** card shows up to three. Click one to see what Dune Pulse remembers of it across the dashboard, PROGRESSION and MAP; click again to stop. The character you play takes over as soon as the game shows one.
+Dune Pulse remembers each of your characters on this PC: level, world, last place, bases, skills and recent sessions. With the game closed, the dashboard's **LAST PLAYED** card shows up to three. Click one to see what Dune Pulse remembers of it across the dashboard, PROGRESSION and MAP; click again to stop. The character you play takes over as soon as the game shows one. Your single-player save's character is added on its own, with its level and faction as of when the game last saved, even if you played it with Dune Pulse closed.
 
 To turn this off, untick **Remember my characters on this PC** in **Settings › GENERAL › Characters**. That deletes what was remembered. **Session history** there lists your sessions and can delete them.
 
@@ -110,7 +110,7 @@ If an update fails, the pill turns red (**UPDATE FAILED**). Choose it for what s
 
 ## Remove it
 
-Open **Windows Settings › Apps › Dune Pulse › Uninstall**. Setup removes the app, the background service, the driver, the Start menu shortcut and the renewal task. Dune: Awakening and its files aren't touched.
+Open **Windows Settings › Apps › Dune Pulse › Uninstall**. Setup removes the app, the background service, the driver, the Start menu shortcut, the renewal task and your Dune Docker sign-in on this PC. Dune: Awakening and its files aren't touched.
 
 **Also remove my Dune Pulse settings and saved bases** is unticked unless you tick it. Ticking it deletes the whole `%LOCALAPPDATA%\DunePulse` folder, **including your single-player save backups**. Copy any backup you want to keep first.
 

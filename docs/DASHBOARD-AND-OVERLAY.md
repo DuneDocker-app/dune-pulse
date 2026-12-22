@@ -44,6 +44,10 @@ Your character at a glance while you play, in Dune Pulse's window or drawn over 
 
 A strip at the top of the dashboard warns when a base you've seen is about to power down. It lists up to three, soonest first, from 10 days before until 7 days after. It's amber, and turns red when any base has less than 3 days left. It shows with the game closed too, so you know before you log in.
 
+### Forget a base
+
+The ✕ at the end of a remembered base's row, under **YOUR BASES** or in the list of other bases, forgets it, for a base you deleted in game. It comes back if Dune Pulse sees it again. *Not yet tried in the app.*
+
 ### Empty values
 
 A value Dune Pulse can't read on your game version, or in this mode, shows **—**. It never makes one up.
