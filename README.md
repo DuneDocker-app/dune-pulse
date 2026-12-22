@@ -145,8 +145,21 @@ Please leave out personal details: character and account names, server names you
 
 ## Things to know
 
-- Dune Pulse is an **unofficial community tool**. It isn't affiliated with or endorsed by Funcom or Legendary. Online, with BattlEye running, Dune Pulse only reads and doesn't change the game. In single player, the optional save edits write to your save after backing it up, and the optional Live Link (`PulseLive.dll`, unticked on a first install) loads into the game only in eligible single-player sessions with BattlEye off, or, on a self-hosted Dune Docker server with BattlEye off, only after you press **Request admin** in the Admin panel and the server's owner has made you an admin. Never use the Admin panel on official servers. Voice chat, only when you start it for a self-hosted server, replaces one game file for that session with BattlEye off. Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it, so use it at your own discretion.
-- It's in **beta**: expect rough edges, and some values may be missing for a while after a game patch.
+- **Unofficial.** Dune Pulse is a community tool. It isn't affiliated with or endorsed by Funcom or Legendary.
+- **Use it at your own discretion.** Neither Funcom nor BattlEye, the game's anti-cheat, has an official position on it.
+- **Beta.** Expect rough edges, and some values may be missing for a while after a game patch.
+- **Read-only online.** With BattlEye running, Dune Pulse only reads and doesn't change the game.
+
+These optional features do change something:
+
+| Feature | Where it works | What it does |
+| --- | --- | --- |
+| **Save edits** | Single player | Writes to your save, after backing it up |
+| **Live Link** (`PulseLive.dll`, unticked on a first install) | Eligible single-player sessions with BattlEye off | Loads into the game |
+| **Admin panel on a server** | A self-hosted Dune Docker server with BattlEye off, where the owner has made you an admin | Loads Live Link into the game, only after you press **Request admin** |
+| **Voice chat** | A self-hosted server with BattlEye off, only when you start it | Replaces one game file for that session |
+
+The Admin panel doesn't work on official servers: Dune Pulse won't load Live Link there.
 
 ## Credits and names
 
